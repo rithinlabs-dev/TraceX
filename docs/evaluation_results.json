@@ -1,0 +1,280 @@
+{
+  "seed42": {
+    "event_level": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 79,
+      "fp": 0,
+      "fn": 0,
+      "false_positive_rate": 0.0
+    },
+    "host_level": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "predicted": [
+        "SRV-APP-01",
+        "SRV-FILE-01",
+        "WS-ALICE-01"
+      ]
+    },
+    "lateral_edges": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "attempted_edges": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "benign_false_alarms": {
+      "count": 0,
+      "pairs": [],
+      "benign_pairs": 5
+    },
+    "techniques_all": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 9,
+      "fp": 0,
+      "fn": 0
+    },
+    "techniques_observed_vs_inferred_mismatch": [],
+    "entry_point_correct": true,
+    "next_targets": {
+      "ranking": [
+        "SRV-BACKUP-01",
+        "DC-01",
+        "SRV-DB-01"
+      ],
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "k": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "confirmed_excluded": true
+    }
+  },
+  "sweep": {
+    "0.0": {
+      "runs": 20,
+      "host_f1": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 20
+      },
+      "host_recall": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 20
+      },
+      "host_precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 20
+      },
+      "lateral_edge_f1": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 20
+      },
+      "event_precision": {
+        "mean": 0.999,
+        "min": 0.988,
+        "max": 1.0,
+        "n": 20
+      },
+      "event_recall": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 20
+      },
+      "event_fpr": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.001,
+        "n": 20
+      },
+      "technique_f1": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 20
+      },
+      "entry_point_accuracy": 1.0,
+      "benign_false_alarm_runs": 0,
+      "next_hit_at_3": 1.0,
+      "next_hit_at_1": 1.0,
+      "next_mrr": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 20
+      },
+      "confirmed_always_excluded": true
+    },
+    "0.1": {
+      "runs": 20,
+      "host_f1": {
+        "mean": 0.965,
+        "min": 0.5,
+        "max": 1.0,
+        "n": 20
+      },
+      "host_recall": {
+        "mean": 0.95,
+        "min": 0.333,
+        "max": 1.0,
+        "n": 20
+      },
+      "host_precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 20
+      },
+      "lateral_edge_f1": {
+        "mean": 0.982,
+        "min": 0.667,
+        "max": 1.0,
+        "n": 19
+      },
+      "event_precision": {
+        "mean": 0.977,
+        "min": 0.889,
+        "max": 1.0,
+        "n": 20
+      },
+      "event_recall": {
+        "mean": 0.955,
+        "min": 0.696,
+        "max": 1.0,
+        "n": 20
+      },
+      "event_fpr": {
+        "mean": 0.001,
+        "min": 0.0,
+        "max": 0.007,
+        "n": 20
+      },
+      "technique_f1": {
+        "mean": 0.949,
+        "min": 0.8,
+        "max": 1.0,
+        "n": 20
+      },
+      "entry_point_accuracy": 1.0,
+      "benign_false_alarm_runs": 0,
+      "next_hit_at_3": 1.0,
+      "next_hit_at_1": 0.95,
+      "next_mrr": {
+        "mean": 0.975,
+        "min": 0.5,
+        "max": 1.0,
+        "n": 20
+      },
+      "confirmed_always_excluded": true
+    },
+    "0.25": {
+      "runs": 20,
+      "host_f1": {
+        "mean": 0.85,
+        "min": 0.5,
+        "max": 1.0,
+        "n": 20
+      },
+      "host_recall": {
+        "mean": 0.783,
+        "min": 0.333,
+        "max": 1.0,
+        "n": 20
+      },
+      "host_precision": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 20
+      },
+      "lateral_edge_f1": {
+        "mean": 0.886,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 17
+      },
+      "event_precision": {
+        "mean": 0.907,
+        "min": 0.547,
+        "max": 1.0,
+        "n": 20
+      },
+      "event_recall": {
+        "mean": 0.899,
+        "min": 0.581,
+        "max": 1.0,
+        "n": 20
+      },
+      "event_fpr": {
+        "mean": 0.007,
+        "min": 0.0,
+        "max": 0.049,
+        "n": 20
+      },
+      "technique_f1": {
+        "mean": 0.851,
+        "min": 0.5,
+        "max": 1.0,
+        "n": 20
+      },
+      "entry_point_accuracy": 0.95,
+      "benign_false_alarm_runs": 2,
+      "next_hit_at_3": 1.0,
+      "next_hit_at_1": 0.8,
+      "next_mrr": {
+        "mean": 0.9,
+        "min": 0.5,
+        "max": 1.0,
+        "n": 20
+      },
+      "confirmed_always_excluded": true
+    }
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ]
+}

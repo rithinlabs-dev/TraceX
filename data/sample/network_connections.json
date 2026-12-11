@@ -1,0 +1,10212 @@
+[
+ {
+  "id": "NET-00103",
+  "ts": 1772841589,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13969
+ },
+ {
+  "id": "NET-00104",
+  "ts": 1772842185,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10830
+ },
+ {
+  "id": "NET-00105",
+  "ts": 1772842798,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3377
+ },
+ {
+  "id": "NET-00106",
+  "ts": 1772843380,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19448
+ },
+ {
+  "id": "NET-00107",
+  "ts": 1772844019,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3400
+ },
+ {
+  "id": "NET-00108",
+  "ts": 1772844601,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17576
+ },
+ {
+  "id": "NET-00109",
+  "ts": 1772845190,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12436
+ },
+ {
+  "id": "NET-00083",
+  "ts": 1772845361,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00084",
+  "ts": 1772845361,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00085",
+  "ts": 1772845381,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00086",
+  "ts": 1772845381,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00087",
+  "ts": 1772845401,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00088",
+  "ts": 1772845401,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00089",
+  "ts": 1772845421,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00090",
+  "ts": 1772845421,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00091",
+  "ts": 1772845441,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00092",
+  "ts": 1772845441,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00093",
+  "ts": 1772845461,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00094",
+  "ts": 1772845461,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00095",
+  "ts": 1772845481,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00096",
+  "ts": 1772845481,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00097",
+  "ts": 1772845501,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00098",
+  "ts": 1772845501,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00099",
+  "ts": 1772845521,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00100",
+  "ts": 1772845521,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00101",
+  "ts": 1772845541,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00102",
+  "ts": 1772845541,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00110",
+  "ts": 1772845815,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9004
+ },
+ {
+  "id": "NET-00111",
+  "ts": 1772846394,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6169
+ },
+ {
+  "id": "NET-00112",
+  "ts": 1772846997,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18800
+ },
+ {
+  "id": "NET-00113",
+  "ts": 1772847608,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18332
+ },
+ {
+  "id": "NET-00114",
+  "ts": 1772848180,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19173
+ },
+ {
+  "id": "NET-00115",
+  "ts": 1772848791,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4394
+ },
+ {
+  "id": "NET-00116",
+  "ts": 1772849417,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5400
+ },
+ {
+  "id": "NET-00117",
+  "ts": 1772849990,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4507
+ },
+ {
+  "id": "NET-00118",
+  "ts": 1772850609,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6093
+ },
+ {
+  "id": "NET-00119",
+  "ts": 1772851190,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7901
+ },
+ {
+  "id": "NET-00120",
+  "ts": 1772851808,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7671
+ },
+ {
+  "id": "NET-00121",
+  "ts": 1772852407,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9650
+ },
+ {
+  "id": "NET-00122",
+  "ts": 1772853000,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9228
+ },
+ {
+  "id": "NET-00123",
+  "ts": 1772853616,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2664
+ },
+ {
+  "id": "NET-00124",
+  "ts": 1772854183,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14879
+ },
+ {
+  "id": "NET-00125",
+  "ts": 1772854813,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2444
+ },
+ {
+  "id": "NET-00126",
+  "ts": 1772855380,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5286
+ },
+ {
+  "id": "NET-00127",
+  "ts": 1772856005,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9583
+ },
+ {
+  "id": "NET-00128",
+  "ts": 1772856586,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15478
+ },
+ {
+  "id": "NET-00129",
+  "ts": 1772857202,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15014
+ },
+ {
+  "id": "NET-00130",
+  "ts": 1772857802,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4665
+ },
+ {
+  "id": "NET-00131",
+  "ts": 1772858383,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5884
+ },
+ {
+  "id": "NET-00132",
+  "ts": 1772859001,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13098
+ },
+ {
+  "id": "NET-00133",
+  "ts": 1772859603,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5852
+ },
+ {
+  "id": "NET-00134",
+  "ts": 1772860197,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2370
+ },
+ {
+  "id": "NET-00135",
+  "ts": 1772860792,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2307
+ },
+ {
+  "id": "NET-00136",
+  "ts": 1772861415,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7883
+ },
+ {
+  "id": "NET-00137",
+  "ts": 1772862007,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4368
+ },
+ {
+  "id": "NET-00138",
+  "ts": 1772862594,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19346
+ },
+ {
+  "id": "NET-00139",
+  "ts": 1772863215,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14316
+ },
+ {
+  "id": "NET-00140",
+  "ts": 1772863818,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6064
+ },
+ {
+  "id": "NET-00141",
+  "ts": 1772864417,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8757
+ },
+ {
+  "id": "NET-00142",
+  "ts": 1772865014,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6801
+ },
+ {
+  "id": "NET-00143",
+  "ts": 1772865615,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1812
+ },
+ {
+  "id": "NET-00144",
+  "ts": 1772866187,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11885
+ },
+ {
+  "id": "NET-00145",
+  "ts": 1772866811,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14491
+ },
+ {
+  "id": "NET-00146",
+  "ts": 1772867412,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9131
+ },
+ {
+  "id": "NET-00147",
+  "ts": 1772867990,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4542
+ },
+ {
+  "id": "NET-00148",
+  "ts": 1772868595,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2268
+ },
+ {
+  "id": "NET-00149",
+  "ts": 1772869214,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8288
+ },
+ {
+  "id": "NET-00150",
+  "ts": 1772869787,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16083
+ },
+ {
+  "id": "NET-00151",
+  "ts": 1772870393,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8457
+ },
+ {
+  "id": "NET-00152",
+  "ts": 1772870988,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7328
+ },
+ {
+  "id": "NET-00153",
+  "ts": 1772871595,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10129
+ },
+ {
+  "id": "NET-00154",
+  "ts": 1772872214,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10146
+ },
+ {
+  "id": "NET-00155",
+  "ts": 1772872794,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17692
+ },
+ {
+  "id": "NET-00156",
+  "ts": 1772873395,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18570
+ },
+ {
+  "id": "NET-00157",
+  "ts": 1772873993,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1904
+ },
+ {
+  "id": "NET-00051",
+  "ts": 1772874207,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 84719
+ },
+ {
+  "id": "NET-00158",
+  "ts": 1772874584,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9559
+ },
+ {
+  "id": "NET-00049",
+  "ts": 1772874605,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 74603
+ },
+ {
+  "id": "NET-00159",
+  "ts": 1772875187,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9698
+ },
+ {
+  "id": "NET-00009",
+  "ts": 1772875251,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2696
+ },
+ {
+  "id": "NET-00065",
+  "ts": 1772875646,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 78569
+ },
+ {
+  "id": "NET-00040",
+  "ts": 1772875668,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 850
+ },
+ {
+  "id": "NET-00052",
+  "ts": 1772875695,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 10834
+ },
+ {
+  "id": "NET-00160",
+  "ts": 1772875781,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15239
+ },
+ {
+  "id": "NET-00069",
+  "ts": 1772875973,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 10907
+ },
+ {
+  "id": "NET-00011",
+  "ts": 1772876269,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 40427
+ },
+ {
+  "id": "NET-00068",
+  "ts": 1772876307,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 26356
+ },
+ {
+  "id": "NET-00161",
+  "ts": 1772876393,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11278
+ },
+ {
+  "id": "NET-00007",
+  "ts": 1772876671,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1970
+ },
+ {
+  "id": "NET-00162",
+  "ts": 1772876997,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17758
+ },
+ {
+  "id": "NET-00163",
+  "ts": 1772877584,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19893
+ },
+ {
+  "id": "NET-00164",
+  "ts": 1772878187,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2454
+ },
+ {
+  "id": "NET-00029",
+  "ts": 1772878401,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3744
+ },
+ {
+  "id": "NET-00067",
+  "ts": 1772878534,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 68562
+ },
+ {
+  "id": "NET-00165",
+  "ts": 1772878808,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1055
+ },
+ {
+  "id": "NET-00166",
+  "ts": 1772879400,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18643
+ },
+ {
+  "id": "NET-00063",
+  "ts": 1772879469,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 739
+ },
+ {
+  "id": "NET-00002",
+  "ts": 1772879726,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1402
+ },
+ {
+  "id": "NET-00167",
+  "ts": 1772880007,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7456
+ },
+ {
+  "id": "NET-00006",
+  "ts": 1772880201,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 918
+ },
+ {
+  "id": "NET-00027",
+  "ts": 1772880316,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2587
+ },
+ {
+  "id": "NET-00048",
+  "ts": 1772880471,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 46313
+ },
+ {
+  "id": "NET-00168",
+  "ts": 1772880594,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3292
+ },
+ {
+  "id": "NET-00050",
+  "ts": 1772880627,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 30864
+ },
+ {
+  "id": "NET-00025",
+  "ts": 1772881102,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3559
+ },
+ {
+  "id": "NET-00169",
+  "ts": 1772881217,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11819
+ },
+ {
+  "id": "NET-00021",
+  "ts": 1772881710,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2823
+ },
+ {
+  "id": "NET-00170",
+  "ts": 1772881804,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5083
+ },
+ {
+  "id": "NET-00054",
+  "ts": 1772882022,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 808
+ },
+ {
+  "id": "NET-00171",
+  "ts": 1772882408,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10840
+ },
+ {
+  "id": "NET-00046",
+  "ts": 1772882977,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2294
+ },
+ {
+  "id": "NET-00172",
+  "ts": 1772883000,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14382
+ },
+ {
+  "id": "NET-00014",
+  "ts": 1772883090,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00015",
+  "ts": 1772883090,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00016",
+  "ts": 1772883091,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00017",
+  "ts": 1772883091,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00173",
+  "ts": 1772883593,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10688
+ },
+ {
+  "id": "NET-00037",
+  "ts": 1772883797,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 40469
+ },
+ {
+  "id": "NET-00174",
+  "ts": 1772884202,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7286
+ },
+ {
+  "id": "NET-00175",
+  "ts": 1772884796,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13423
+ },
+ {
+  "id": "NET-00060",
+  "ts": 1772884914,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1586
+ },
+ {
+  "id": "NET-00176",
+  "ts": 1772885407,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6702
+ },
+ {
+  "id": "NET-00058",
+  "ts": 1772885704,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1375
+ },
+ {
+  "id": "NET-00177",
+  "ts": 1772886004,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10861
+ },
+ {
+  "id": "NET-00005",
+  "ts": 1772886171,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1136
+ },
+ {
+  "id": "NET-00062",
+  "ts": 1772886182,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1134
+ },
+ {
+  "id": "NET-00178",
+  "ts": 1772886596,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1013
+ },
+ {
+  "id": "NET-00055",
+  "ts": 1772886762,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 707
+ },
+ {
+  "id": "NET-00053",
+  "ts": 1772886920,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1251
+ },
+ {
+  "id": "NET-00003",
+  "ts": 1772886937,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3815
+ },
+ {
+  "id": "NET-00179",
+  "ts": 1772887192,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7887
+ },
+ {
+  "id": "NET-00024",
+  "ts": 1772887214,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1071
+ },
+ {
+  "id": "NET-00066",
+  "ts": 1772887731,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 71615
+ },
+ {
+  "id": "NET-00180",
+  "ts": 1772887797,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11559
+ },
+ {
+  "id": "NET-00038",
+  "ts": 1772888071,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1986
+ },
+ {
+  "id": "NET-00028",
+  "ts": 1772888213,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 949
+ },
+ {
+  "id": "NET-00181",
+  "ts": 1772888398,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15488
+ },
+ {
+  "id": "NET-00001",
+  "ts": 1772888554,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2798
+ },
+ {
+  "id": "NET-00182",
+  "ts": 1772889007,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17750
+ },
+ {
+  "id": "NET-00044",
+  "ts": 1772889197,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1367
+ },
+ {
+  "id": "NET-00032",
+  "ts": 1772889238,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 74512
+ },
+ {
+  "id": "NET-00042",
+  "ts": 1772889341,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1025
+ },
+ {
+  "id": "NET-00183",
+  "ts": 1772889598,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6560
+ },
+ {
+  "id": "NET-00018",
+  "ts": 1772890040,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3952
+ },
+ {
+  "id": "NET-00184",
+  "ts": 1772890206,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10299
+ },
+ {
+  "id": "NET-00064",
+  "ts": 1772890680,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3563
+ },
+ {
+  "id": "NET-00185",
+  "ts": 1772890800,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11983
+ },
+ {
+  "id": "NET-00026",
+  "ts": 1772890836,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1982
+ },
+ {
+  "id": "NET-00031",
+  "ts": 1772891161,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 63348
+ },
+ {
+  "id": "NET-00077",
+  "ts": 1772891318,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00078",
+  "ts": 1772891318,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00079",
+  "ts": 1772891319,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00080",
+  "ts": 1772891319,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00081",
+  "ts": 1772891320,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00082",
+  "ts": 1772891320,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00186",
+  "ts": 1772891383,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8696
+ },
+ {
+  "id": "NET-00187",
+  "ts": 1772892006,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8361
+ },
+ {
+  "id": "NET-00071",
+  "ts": 1772892214,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00072",
+  "ts": 1772892214,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00073",
+  "ts": 1772892215,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00074",
+  "ts": 1772892215,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00075",
+  "ts": 1772892216,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00076",
+  "ts": 1772892216,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00188",
+  "ts": 1772892612,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5828
+ },
+ {
+  "id": "NET-00056",
+  "ts": 1772892781,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 882
+ },
+ {
+  "id": "NET-00023",
+  "ts": 1772892876,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3133
+ },
+ {
+  "id": "NET-00043",
+  "ts": 1772893000,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1585
+ },
+ {
+  "id": "NET-00189",
+  "ts": 1772893180,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9023
+ },
+ {
+  "id": "NET-00070",
+  "ts": 1772893446,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 32828
+ },
+ {
+  "id": "NET-00034",
+  "ts": 1772893592,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 17014
+ },
+ {
+  "id": "NET-00030",
+  "ts": 1772893597,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2076
+ },
+ {
+  "id": "NET-00035",
+  "ts": 1772893633,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 72381
+ },
+ {
+  "id": "NET-00190",
+  "ts": 1772893819,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3386
+ },
+ {
+  "id": "NET-00191",
+  "ts": 1772894398,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19863
+ },
+ {
+  "id": "NET-00192",
+  "ts": 1772894987,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13582
+ },
+ {
+  "id": "NET-00041",
+  "ts": 1772895078,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3615
+ },
+ {
+  "id": "NET-00193",
+  "ts": 1772895599,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8994
+ },
+ {
+  "id": "NET-00036",
+  "ts": 1772895625,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 86012
+ },
+ {
+  "id": "NET-00019",
+  "ts": 1772896127,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1438
+ },
+ {
+  "id": "NET-00194",
+  "ts": 1772896185,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1181
+ },
+ {
+  "id": "NET-00195",
+  "ts": 1772896815,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4492
+ },
+ {
+  "id": "NET-00196",
+  "ts": 1772897411,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8170
+ },
+ {
+  "id": "NET-00020",
+  "ts": 1772897667,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2143
+ },
+ {
+  "id": "NET-00012",
+  "ts": 1772897886,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 83070
+ },
+ {
+  "id": "NET-00197",
+  "ts": 1772897987,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17972
+ },
+ {
+  "id": "NET-00008",
+  "ts": 1772898407,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3805
+ },
+ {
+  "id": "NET-00198",
+  "ts": 1772898598,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19265
+ },
+ {
+  "id": "NET-00033",
+  "ts": 1772898790,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 3504
+ },
+ {
+  "id": "NET-00059",
+  "ts": 1772898901,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1174
+ },
+ {
+  "id": "NET-00004",
+  "ts": 1772899035,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3359
+ },
+ {
+  "id": "NET-00199",
+  "ts": 1772899189,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4976
+ },
+ {
+  "id": "NET-00022",
+  "ts": 1772899239,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1370
+ },
+ {
+  "id": "NET-00039",
+  "ts": 1772899307,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1480
+ },
+ {
+  "id": "NET-00013",
+  "ts": 1772899501,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 49400
+ },
+ {
+  "id": "NET-00200",
+  "ts": 1772899798,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16225
+ },
+ {
+  "id": "NET-00047",
+  "ts": 1772899908,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 995
+ },
+ {
+  "id": "NET-00201",
+  "ts": 1772900406,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19314
+ },
+ {
+  "id": "NET-00057",
+  "ts": 1772900679,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1181
+ },
+ {
+  "id": "NET-00061",
+  "ts": 1772900683,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1668
+ },
+ {
+  "id": "NET-00045",
+  "ts": 1772900752,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3420
+ },
+ {
+  "id": "NET-00202",
+  "ts": 1772901003,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15502
+ },
+ {
+  "id": "NET-00203",
+  "ts": 1772901604,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17540
+ },
+ {
+  "id": "NET-00010",
+  "ts": 1772902025,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 51615
+ },
+ {
+  "id": "NET-00204",
+  "ts": 1772902197,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18952
+ },
+ {
+  "id": "NET-00205",
+  "ts": 1772902797,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6215
+ },
+ {
+  "id": "NET-00206",
+  "ts": 1772903409,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16554
+ },
+ {
+  "id": "NET-00207",
+  "ts": 1772903998,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9101
+ },
+ {
+  "id": "NET-00208",
+  "ts": 1772904613,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10086
+ },
+ {
+  "id": "NET-00209",
+  "ts": 1772905210,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18081
+ },
+ {
+  "id": "NET-00210",
+  "ts": 1772905799,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8839
+ },
+ {
+  "id": "NET-00211",
+  "ts": 1772906390,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3538
+ },
+ {
+  "id": "NET-00212",
+  "ts": 1772907008,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8683
+ },
+ {
+  "id": "NET-00213",
+  "ts": 1772907590,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11476
+ },
+ {
+  "id": "NET-00214",
+  "ts": 1772908215,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3640
+ },
+ {
+  "id": "NET-00215",
+  "ts": 1772908785,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8577
+ },
+ {
+  "id": "NET-00216",
+  "ts": 1772909395,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6007
+ },
+ {
+  "id": "NET-00217",
+  "ts": 1772910008,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3104
+ },
+ {
+  "id": "NET-00218",
+  "ts": 1772910596,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11842
+ },
+ {
+  "id": "NET-00219",
+  "ts": 1772911201,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14624
+ },
+ {
+  "id": "NET-00220",
+  "ts": 1772911782,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14767
+ },
+ {
+  "id": "NET-00221",
+  "ts": 1772912395,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1640
+ },
+ {
+  "id": "NET-00222",
+  "ts": 1772913014,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19864
+ },
+ {
+  "id": "NET-00223",
+  "ts": 1772913595,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1193
+ },
+ {
+  "id": "NET-00224",
+  "ts": 1772914217,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10784
+ },
+ {
+  "id": "NET-00225",
+  "ts": 1772914810,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14730
+ },
+ {
+  "id": "NET-00226",
+  "ts": 1772915401,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18895
+ },
+ {
+  "id": "NET-00227",
+  "ts": 1772916011,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8226
+ },
+ {
+  "id": "NET-00228",
+  "ts": 1772916599,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9943
+ },
+ {
+  "id": "NET-00229",
+  "ts": 1772917197,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1951
+ },
+ {
+  "id": "NET-00230",
+  "ts": 1772917795,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14248
+ },
+ {
+  "id": "NET-00231",
+  "ts": 1772918408,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16315
+ },
+ {
+  "id": "NET-00232",
+  "ts": 1772919016,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18502
+ },
+ {
+  "id": "NET-00233",
+  "ts": 1772919581,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13911
+ },
+ {
+  "id": "NET-00234",
+  "ts": 1772920203,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1888
+ },
+ {
+  "id": "NET-00235",
+  "ts": 1772920783,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15044
+ },
+ {
+  "id": "NET-00236",
+  "ts": 1772921385,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16128
+ },
+ {
+  "id": "NET-00237",
+  "ts": 1772921987,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9524
+ },
+ {
+  "id": "NET-00238",
+  "ts": 1772922595,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7935
+ },
+ {
+  "id": "NET-00239",
+  "ts": 1772923198,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12059
+ },
+ {
+  "id": "NET-00240",
+  "ts": 1772923810,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13423
+ },
+ {
+  "id": "NET-00241",
+  "ts": 1772924391,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14813
+ },
+ {
+  "id": "NET-00242",
+  "ts": 1772924990,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3683
+ },
+ {
+  "id": "NET-00243",
+  "ts": 1772925598,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18675
+ },
+ {
+  "id": "NET-00244",
+  "ts": 1772926182,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12467
+ },
+ {
+  "id": "NET-00245",
+  "ts": 1772926788,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3248
+ },
+ {
+  "id": "NET-00246",
+  "ts": 1772927411,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2319
+ },
+ {
+  "id": "NET-00352",
+  "ts": 1772927995,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11544
+ },
+ {
+  "id": "NET-00353",
+  "ts": 1772928614,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8825
+ },
+ {
+  "id": "NET-00354",
+  "ts": 1772929202,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8653
+ },
+ {
+  "id": "NET-00355",
+  "ts": 1772929814,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14460
+ },
+ {
+  "id": "NET-00356",
+  "ts": 1772930381,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16498
+ },
+ {
+  "id": "NET-00357",
+  "ts": 1772931008,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13492
+ },
+ {
+  "id": "NET-00358",
+  "ts": 1772931595,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5984
+ },
+ {
+  "id": "NET-00332",
+  "ts": 1772931804,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00333",
+  "ts": 1772931804,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00334",
+  "ts": 1772931824,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00335",
+  "ts": 1772931824,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00336",
+  "ts": 1772931844,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00337",
+  "ts": 1772931844,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00338",
+  "ts": 1772931864,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00339",
+  "ts": 1772931864,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00340",
+  "ts": 1772931884,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00341",
+  "ts": 1772931884,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00342",
+  "ts": 1772931904,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00343",
+  "ts": 1772931904,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00344",
+  "ts": 1772931924,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00345",
+  "ts": 1772931924,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00346",
+  "ts": 1772931944,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00347",
+  "ts": 1772931944,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00348",
+  "ts": 1772931964,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00349",
+  "ts": 1772931964,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00350",
+  "ts": 1772931984,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00351",
+  "ts": 1772931984,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00359",
+  "ts": 1772932199,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2213
+ },
+ {
+  "id": "NET-00360",
+  "ts": 1772932785,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11878
+ },
+ {
+  "id": "NET-00361",
+  "ts": 1772933414,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15427
+ },
+ {
+  "id": "NET-00362",
+  "ts": 1772933983,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15972
+ },
+ {
+  "id": "NET-00363",
+  "ts": 1772934580,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5723
+ },
+ {
+  "id": "NET-00364",
+  "ts": 1772935196,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6058
+ },
+ {
+  "id": "NET-00365",
+  "ts": 1772935782,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9684
+ },
+ {
+  "id": "NET-00366",
+  "ts": 1772936393,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14024
+ },
+ {
+  "id": "NET-00367",
+  "ts": 1772937005,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11766
+ },
+ {
+  "id": "NET-00368",
+  "ts": 1772937614,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18485
+ },
+ {
+  "id": "NET-00369",
+  "ts": 1772938195,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11376
+ },
+ {
+  "id": "NET-00370",
+  "ts": 1772938805,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16989
+ },
+ {
+  "id": "NET-00371",
+  "ts": 1772939414,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2176
+ },
+ {
+  "id": "NET-00372",
+  "ts": 1772940004,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8692
+ },
+ {
+  "id": "NET-00373",
+  "ts": 1772940605,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10416
+ },
+ {
+  "id": "NET-00374",
+  "ts": 1772941219,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3961
+ },
+ {
+  "id": "NET-00375",
+  "ts": 1772941797,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4225
+ },
+ {
+  "id": "NET-00376",
+  "ts": 1772942410,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4293
+ },
+ {
+  "id": "NET-00377",
+  "ts": 1772942997,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10812
+ },
+ {
+  "id": "NET-00378",
+  "ts": 1772943616,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2507
+ },
+ {
+  "id": "NET-00379",
+  "ts": 1772944192,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2838
+ },
+ {
+  "id": "NET-00380",
+  "ts": 1772944791,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13282
+ },
+ {
+  "id": "NET-00381",
+  "ts": 1772945397,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9001
+ },
+ {
+  "id": "NET-00382",
+  "ts": 1772946001,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19544
+ },
+ {
+  "id": "NET-00383",
+  "ts": 1772946607,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6900
+ },
+ {
+  "id": "NET-00384",
+  "ts": 1772947186,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3587
+ },
+ {
+  "id": "NET-00385",
+  "ts": 1772947804,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13535
+ },
+ {
+  "id": "NET-00386",
+  "ts": 1772948404,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8891
+ },
+ {
+  "id": "NET-00387",
+  "ts": 1772948999,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5689
+ },
+ {
+  "id": "NET-00388",
+  "ts": 1772949589,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9322
+ },
+ {
+  "id": "NET-00389",
+  "ts": 1772950198,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1307
+ },
+ {
+  "id": "NET-00390",
+  "ts": 1772950815,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16245
+ },
+ {
+  "id": "NET-00391",
+  "ts": 1772951416,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18910
+ },
+ {
+  "id": "NET-00392",
+  "ts": 1772951986,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15474
+ },
+ {
+  "id": "NET-00393",
+  "ts": 1772952617,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10802
+ },
+ {
+  "id": "NET-00394",
+  "ts": 1772953205,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14903
+ },
+ {
+  "id": "NET-00395",
+  "ts": 1772953807,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15969
+ },
+ {
+  "id": "NET-00396",
+  "ts": 1772954413,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7527
+ },
+ {
+  "id": "NET-00397",
+  "ts": 1772955019,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16833
+ },
+ {
+  "id": "NET-00398",
+  "ts": 1772955584,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13496
+ },
+ {
+  "id": "NET-00399",
+  "ts": 1772956202,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19835
+ },
+ {
+  "id": "NET-00400",
+  "ts": 1772956791,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10674
+ },
+ {
+  "id": "NET-00401",
+  "ts": 1772957380,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13969
+ },
+ {
+  "id": "NET-00402",
+  "ts": 1772957990,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19544
+ },
+ {
+  "id": "NET-00403",
+  "ts": 1772958614,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2607
+ },
+ {
+  "id": "NET-00404",
+  "ts": 1772959216,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17276
+ },
+ {
+  "id": "NET-00405",
+  "ts": 1772959813,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10378
+ },
+ {
+  "id": "NET-00406",
+  "ts": 1772960411,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8540
+ },
+ {
+  "id": "NET-00251",
+  "ts": 1772960692,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 850
+ },
+ {
+  "id": "NET-00407",
+  "ts": 1772961004,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12544
+ },
+ {
+  "id": "NET-00295",
+  "ts": 1772961558,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2427
+ },
+ {
+  "id": "NET-00408",
+  "ts": 1772961588,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7230
+ },
+ {
+  "id": "NET-00409",
+  "ts": 1772962204,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5481
+ },
+ {
+  "id": "NET-00274",
+  "ts": 1772962533,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1121
+ },
+ {
+  "id": "NET-00285",
+  "ts": 1772962561,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 2350
+ },
+ {
+  "id": "NET-00410",
+  "ts": 1772962805,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2291
+ },
+ {
+  "id": "NET-00293",
+  "ts": 1772963030,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3632
+ },
+ {
+  "id": "NET-00411",
+  "ts": 1772963392,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15444
+ },
+ {
+  "id": "NET-00412",
+  "ts": 1772963981,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12955
+ },
+ {
+  "id": "NET-00288",
+  "ts": 1772963981,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3366
+ },
+ {
+  "id": "NET-00413",
+  "ts": 1772964609,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3953
+ },
+ {
+  "id": "NET-00275",
+  "ts": 1772964696,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 848
+ },
+ {
+  "id": "NET-00307",
+  "ts": 1772964961,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2762
+ },
+ {
+  "id": "NET-00414",
+  "ts": 1772965216,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11705
+ },
+ {
+  "id": "NET-00297",
+  "ts": 1772965626,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3100
+ },
+ {
+  "id": "NET-00415",
+  "ts": 1772965809,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6755
+ },
+ {
+  "id": "NET-00265",
+  "ts": 1772965916,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 65464
+ },
+ {
+  "id": "NET-00416",
+  "ts": 1772966388,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18675
+ },
+ {
+  "id": "NET-00256",
+  "ts": 1772966781,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1754
+ },
+ {
+  "id": "NET-00417",
+  "ts": 1772967015,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12988
+ },
+ {
+  "id": "NET-00262",
+  "ts": 1772967039,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 27242
+ },
+ {
+  "id": "NET-00284",
+  "ts": 1772967308,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 74350
+ },
+ {
+  "id": "NET-00252",
+  "ts": 1772967351,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2501
+ },
+ {
+  "id": "NET-00418",
+  "ts": 1772967601,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9930
+ },
+ {
+  "id": "NET-00261",
+  "ts": 1772968202,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 34951
+ },
+ {
+  "id": "NET-00419",
+  "ts": 1772968213,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9420
+ },
+ {
+  "id": "NET-00250",
+  "ts": 1772968454,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2776
+ },
+ {
+  "id": "NET-00270",
+  "ts": 1772968588,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2304
+ },
+ {
+  "id": "NET-00302",
+  "ts": 1772968700,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 54488
+ },
+ {
+  "id": "NET-00420",
+  "ts": 1772968816,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16789
+ },
+ {
+  "id": "NET-00279",
+  "ts": 1772968963,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1750
+ },
+ {
+  "id": "NET-00266",
+  "ts": 1772969129,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00267",
+  "ts": 1772969129,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00268",
+  "ts": 1772969130,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00269",
+  "ts": 1772969130,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00421",
+  "ts": 1772969418,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10671
+ },
+ {
+  "id": "NET-00263",
+  "ts": 1772969487,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 72236
+ },
+ {
+  "id": "NET-00292",
+  "ts": 1772969682,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 605
+ },
+ {
+  "id": "NET-00248",
+  "ts": 1772969760,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1368
+ },
+ {
+  "id": "NET-00260",
+  "ts": 1772969926,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 61473
+ },
+ {
+  "id": "NET-00422",
+  "ts": 1772970009,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12099
+ },
+ {
+  "id": "NET-00247",
+  "ts": 1772970088,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3985
+ },
+ {
+  "id": "NET-00319",
+  "ts": 1772970188,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 68550
+ },
+ {
+  "id": "NET-00271",
+  "ts": 1772970212,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1534
+ },
+ {
+  "id": "NET-00299",
+  "ts": 1772970421,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1815
+ },
+ {
+  "id": "NET-00423",
+  "ts": 1772970612,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16346
+ },
+ {
+  "id": "NET-00249",
+  "ts": 1772970618,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1894
+ },
+ {
+  "id": "NET-00424",
+  "ts": 1772971218,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5612
+ },
+ {
+  "id": "NET-00315",
+  "ts": 1772971447,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 80561
+ },
+ {
+  "id": "NET-00425",
+  "ts": 1772971810,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8392
+ },
+ {
+  "id": "NET-00289",
+  "ts": 1772971992,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2549
+ },
+ {
+  "id": "NET-00308",
+  "ts": 1772972150,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3946
+ },
+ {
+  "id": "NET-00286",
+  "ts": 1772972165,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 79832
+ },
+ {
+  "id": "NET-00301",
+  "ts": 1772972255,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 66942
+ },
+ {
+  "id": "NET-00426",
+  "ts": 1772972414,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14022
+ },
+ {
+  "id": "NET-00427",
+  "ts": 1772973018,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19262
+ },
+ {
+  "id": "NET-00314",
+  "ts": 1772973555,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 20958
+ },
+ {
+  "id": "NET-00428",
+  "ts": 1772973594,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13929
+ },
+ {
+  "id": "NET-00254",
+  "ts": 1772974111,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2335
+ },
+ {
+  "id": "NET-00429",
+  "ts": 1772974180,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18582
+ },
+ {
+  "id": "NET-00305",
+  "ts": 1772974359,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3080
+ },
+ {
+  "id": "NET-00430",
+  "ts": 1772974784,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13077
+ },
+ {
+  "id": "NET-00316",
+  "ts": 1772975037,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 19892
+ },
+ {
+  "id": "NET-00296",
+  "ts": 1772975346,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1639
+ },
+ {
+  "id": "NET-00431",
+  "ts": 1772975406,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9590
+ },
+ {
+  "id": "NET-00278",
+  "ts": 1772975450,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2313
+ },
+ {
+  "id": "NET-00258",
+  "ts": 1772975690,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 57771
+ },
+ {
+  "id": "NET-00290",
+  "ts": 1772975951,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 829
+ },
+ {
+  "id": "NET-00432",
+  "ts": 1772976003,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13172
+ },
+ {
+  "id": "NET-00253",
+  "ts": 1772976389,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3328
+ },
+ {
+  "id": "NET-00433",
+  "ts": 1772976584,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8661
+ },
+ {
+  "id": "NET-00280",
+  "ts": 1772976776,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2997
+ },
+ {
+  "id": "NET-00434",
+  "ts": 1772977198,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19396
+ },
+ {
+  "id": "NET-00291",
+  "ts": 1772977623,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3508
+ },
+ {
+  "id": "NET-00435",
+  "ts": 1772977793,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8253
+ },
+ {
+  "id": "NET-00306",
+  "ts": 1772977935,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3407
+ },
+ {
+  "id": "NET-00320",
+  "ts": 1772978187,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00321",
+  "ts": 1772978187,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00322",
+  "ts": 1772978188,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00323",
+  "ts": 1772978188,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00324",
+  "ts": 1772978189,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00325",
+  "ts": 1772978189,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00326",
+  "ts": 1772978323,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00327",
+  "ts": 1772978323,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00328",
+  "ts": 1772978324,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00329",
+  "ts": 1772978324,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00330",
+  "ts": 1772978325,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00331",
+  "ts": 1772978325,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00436",
+  "ts": 1772978405,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16213
+ },
+ {
+  "id": "NET-00282",
+  "ts": 1772978414,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 36687
+ },
+ {
+  "id": "NET-00437",
+  "ts": 1772979016,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10902
+ },
+ {
+  "id": "NET-00310",
+  "ts": 1772979054,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2541
+ },
+ {
+  "id": "NET-00283",
+  "ts": 1772979420,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 22585
+ },
+ {
+  "id": "NET-00257",
+  "ts": 1772979522,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2438
+ },
+ {
+  "id": "NET-00438",
+  "ts": 1772979605,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4823
+ },
+ {
+  "id": "NET-00294",
+  "ts": 1772979761,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2860
+ },
+ {
+  "id": "NET-00439",
+  "ts": 1772980185,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2219
+ },
+ {
+  "id": "NET-00312",
+  "ts": 1772980715,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3919
+ },
+ {
+  "id": "NET-00440",
+  "ts": 1772980792,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17142
+ },
+ {
+  "id": "NET-00441",
+  "ts": 1772981384,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8693
+ },
+ {
+  "id": "NET-00442",
+  "ts": 1772982015,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5445
+ },
+ {
+  "id": "NET-00277",
+  "ts": 1772982415,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3677
+ },
+ {
+  "id": "NET-00443",
+  "ts": 1772982595,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13157
+ },
+ {
+  "id": "NET-00318",
+  "ts": 1772982653,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 56387
+ },
+ {
+  "id": "NET-00444",
+  "ts": 1772983206,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18701
+ },
+ {
+  "id": "NET-00255",
+  "ts": 1772983236,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1705
+ },
+ {
+  "id": "NET-00445",
+  "ts": 1772983796,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6063
+ },
+ {
+  "id": "NET-00303",
+  "ts": 1772983830,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 74102
+ },
+ {
+  "id": "NET-00298",
+  "ts": 1772983850,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2425
+ },
+ {
+  "id": "NET-00273",
+  "ts": 1772984076,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2514
+ },
+ {
+  "id": "NET-00287",
+  "ts": 1772984138,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2298
+ },
+ {
+  "id": "NET-00446",
+  "ts": 1772984415,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4244
+ },
+ {
+  "id": "NET-00447",
+  "ts": 1772985013,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14373
+ },
+ {
+  "id": "NET-00300",
+  "ts": 1772985102,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 45228
+ },
+ {
+  "id": "NET-00317",
+  "ts": 1772985283,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 38208
+ },
+ {
+  "id": "NET-00448",
+  "ts": 1772985617,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10166
+ },
+ {
+  "id": "NET-00449",
+  "ts": 1772986181,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13141
+ },
+ {
+  "id": "NET-00309",
+  "ts": 1772986692,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 981
+ },
+ {
+  "id": "NET-00450",
+  "ts": 1772986788,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15571
+ },
+ {
+  "id": "NET-00304",
+  "ts": 1772987116,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3360
+ },
+ {
+  "id": "NET-00311",
+  "ts": 1772987260,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2584
+ },
+ {
+  "id": "NET-00451",
+  "ts": 1772987418,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12884
+ },
+ {
+  "id": "NET-00272",
+  "ts": 1772987502,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 967
+ },
+ {
+  "id": "NET-00264",
+  "ts": 1772987785,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 26267
+ },
+ {
+  "id": "NET-00452",
+  "ts": 1772987983,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13036
+ },
+ {
+  "id": "NET-00281",
+  "ts": 1772988051,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3624
+ },
+ {
+  "id": "NET-00453",
+  "ts": 1772988601,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12753
+ },
+ {
+  "id": "NET-00313",
+  "ts": 1772988631,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 33946
+ },
+ {
+  "id": "NET-00276",
+  "ts": 1772989024,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2785
+ },
+ {
+  "id": "NET-00259",
+  "ts": 1772989102,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 74140
+ },
+ {
+  "id": "NET-00454",
+  "ts": 1772989182,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10040
+ },
+ {
+  "id": "NET-00455",
+  "ts": 1772989787,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5002
+ },
+ {
+  "id": "NET-00456",
+  "ts": 1772990417,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15900
+ },
+ {
+  "id": "NET-00457",
+  "ts": 1772990983,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7950
+ },
+ {
+  "id": "NET-00458",
+  "ts": 1772991605,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1699
+ },
+ {
+  "id": "NET-00459",
+  "ts": 1772992182,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11928
+ },
+ {
+  "id": "NET-00460",
+  "ts": 1772992789,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5126
+ },
+ {
+  "id": "NET-00461",
+  "ts": 1772993411,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7724
+ },
+ {
+  "id": "NET-00462",
+  "ts": 1772993982,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19160
+ },
+ {
+  "id": "NET-00463",
+  "ts": 1772994588,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8076
+ },
+ {
+  "id": "NET-00464",
+  "ts": 1772995212,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8634
+ },
+ {
+  "id": "NET-00465",
+  "ts": 1772995793,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5835
+ },
+ {
+  "id": "NET-00466",
+  "ts": 1772996411,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1092
+ },
+ {
+  "id": "NET-00467",
+  "ts": 1772996991,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5741
+ },
+ {
+  "id": "NET-00468",
+  "ts": 1772997619,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18701
+ },
+ {
+  "id": "NET-00469",
+  "ts": 1772998190,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6717
+ },
+ {
+  "id": "NET-00470",
+  "ts": 1772998784,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1844
+ },
+ {
+  "id": "NET-00471",
+  "ts": 1772999385,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12738
+ },
+ {
+  "id": "NET-00472",
+  "ts": 1773000011,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8796
+ },
+ {
+  "id": "NET-00473",
+  "ts": 1773000603,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1517
+ },
+ {
+  "id": "NET-00474",
+  "ts": 1773001186,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2717
+ },
+ {
+  "id": "NET-00475",
+  "ts": 1773001785,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14794
+ },
+ {
+  "id": "NET-00476",
+  "ts": 1773002401,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3082
+ },
+ {
+  "id": "NET-00477",
+  "ts": 1773002999,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12863
+ },
+ {
+  "id": "NET-00478",
+  "ts": 1773003600,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4573
+ },
+ {
+  "id": "NET-00479",
+  "ts": 1773004198,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8259
+ },
+ {
+  "id": "NET-00480",
+  "ts": 1773004817,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2420
+ },
+ {
+  "id": "NET-00481",
+  "ts": 1773005409,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18086
+ },
+ {
+  "id": "NET-00482",
+  "ts": 1773005992,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2020
+ },
+ {
+  "id": "NET-00483",
+  "ts": 1773006582,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16695
+ },
+ {
+  "id": "NET-00484",
+  "ts": 1773007213,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14968
+ },
+ {
+  "id": "NET-00485",
+  "ts": 1773007807,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17065
+ },
+ {
+  "id": "NET-00486",
+  "ts": 1773008408,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15534
+ },
+ {
+  "id": "NET-00487",
+  "ts": 1773008982,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3647
+ },
+ {
+  "id": "NET-00488",
+  "ts": 1773009592,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5860
+ },
+ {
+  "id": "NET-00489",
+  "ts": 1773010182,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10011
+ },
+ {
+  "id": "NET-00490",
+  "ts": 1773010804,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18968
+ },
+ {
+  "id": "NET-00491",
+  "ts": 1773011408,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13481
+ },
+ {
+  "id": "NET-00492",
+  "ts": 1773012019,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18385
+ },
+ {
+  "id": "NET-00493",
+  "ts": 1773012591,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17565
+ },
+ {
+  "id": "NET-00494",
+  "ts": 1773013204,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4249
+ },
+ {
+  "id": "NET-00495",
+  "ts": 1773013811,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4749
+ },
+ {
+  "id": "NET-00593",
+  "ts": 1773014415,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1873
+ },
+ {
+  "id": "NET-00594",
+  "ts": 1773014996,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13991
+ },
+ {
+  "id": "NET-00595",
+  "ts": 1773015600,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8725
+ },
+ {
+  "id": "NET-00596",
+  "ts": 1773016195,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3674
+ },
+ {
+  "id": "NET-00597",
+  "ts": 1773016794,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1923
+ },
+ {
+  "id": "NET-00598",
+  "ts": 1773017392,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4246
+ },
+ {
+  "id": "NET-00599",
+  "ts": 1773018013,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11986
+ },
+ {
+  "id": "NET-00573",
+  "ts": 1773018551,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00574",
+  "ts": 1773018551,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00575",
+  "ts": 1773018571,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00576",
+  "ts": 1773018571,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00577",
+  "ts": 1773018591,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00578",
+  "ts": 1773018591,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00579",
+  "ts": 1773018611,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00580",
+  "ts": 1773018611,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00600",
+  "ts": 1773018611,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5508
+ },
+ {
+  "id": "NET-00581",
+  "ts": 1773018631,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00582",
+  "ts": 1773018631,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00583",
+  "ts": 1773018651,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00584",
+  "ts": 1773018651,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00585",
+  "ts": 1773018671,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00586",
+  "ts": 1773018671,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00587",
+  "ts": 1773018691,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00588",
+  "ts": 1773018691,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00589",
+  "ts": 1773018711,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00590",
+  "ts": 1773018711,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00591",
+  "ts": 1773018731,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00592",
+  "ts": 1773018731,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00601",
+  "ts": 1773019181,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16481
+ },
+ {
+  "id": "NET-00602",
+  "ts": 1773019807,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5547
+ },
+ {
+  "id": "NET-00603",
+  "ts": 1773020410,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16371
+ },
+ {
+  "id": "NET-00604",
+  "ts": 1773020997,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1172
+ },
+ {
+  "id": "NET-00605",
+  "ts": 1773021616,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1622
+ },
+ {
+  "id": "NET-00606",
+  "ts": 1773022190,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5899
+ },
+ {
+  "id": "NET-00607",
+  "ts": 1773022801,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18294
+ },
+ {
+  "id": "NET-00608",
+  "ts": 1773023396,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10440
+ },
+ {
+  "id": "NET-00609",
+  "ts": 1773023989,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4992
+ },
+ {
+  "id": "NET-00610",
+  "ts": 1773024581,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14756
+ },
+ {
+  "id": "NET-00611",
+  "ts": 1773025205,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15978
+ },
+ {
+  "id": "NET-00612",
+  "ts": 1773025782,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17378
+ },
+ {
+  "id": "NET-00613",
+  "ts": 1773026403,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1538
+ },
+ {
+  "id": "NET-00614",
+  "ts": 1773027005,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19843
+ },
+ {
+  "id": "NET-00615",
+  "ts": 1773027589,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5704
+ },
+ {
+  "id": "NET-00616",
+  "ts": 1773028191,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1051
+ },
+ {
+  "id": "NET-00617",
+  "ts": 1773028804,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8882
+ },
+ {
+  "id": "NET-00618",
+  "ts": 1773029402,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7137
+ },
+ {
+  "id": "NET-00619",
+  "ts": 1773030006,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3805
+ },
+ {
+  "id": "NET-00620",
+  "ts": 1773030600,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12816
+ },
+ {
+  "id": "NET-00621",
+  "ts": 1773031182,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18237
+ },
+ {
+  "id": "NET-00622",
+  "ts": 1773031801,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17633
+ },
+ {
+  "id": "NET-00623",
+  "ts": 1773032402,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13794
+ },
+ {
+  "id": "NET-00624",
+  "ts": 1773033014,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2426
+ },
+ {
+  "id": "NET-00625",
+  "ts": 1773033605,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13232
+ },
+ {
+  "id": "NET-00626",
+  "ts": 1773034190,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1532
+ },
+ {
+  "id": "NET-00627",
+  "ts": 1773034794,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3213
+ },
+ {
+  "id": "NET-00628",
+  "ts": 1773035393,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4396
+ },
+ {
+  "id": "NET-00629",
+  "ts": 1773036010,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11895
+ },
+ {
+  "id": "NET-00630",
+  "ts": 1773036585,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12544
+ },
+ {
+  "id": "NET-00631",
+  "ts": 1773037201,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6737
+ },
+ {
+  "id": "NET-00632",
+  "ts": 1773037813,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16224
+ },
+ {
+  "id": "NET-00633",
+  "ts": 1773038419,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16680
+ },
+ {
+  "id": "NET-00634",
+  "ts": 1773039005,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5418
+ },
+ {
+  "id": "NET-00635",
+  "ts": 1773039582,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15997
+ },
+ {
+  "id": "NET-00636",
+  "ts": 1773040181,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7605
+ },
+ {
+  "id": "NET-00637",
+  "ts": 1773040781,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7536
+ },
+ {
+  "id": "NET-00638",
+  "ts": 1773041415,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11341
+ },
+ {
+  "id": "NET-00639",
+  "ts": 1773042017,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17888
+ },
+ {
+  "id": "NET-00640",
+  "ts": 1773042595,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18794
+ },
+ {
+  "id": "NET-00641",
+  "ts": 1773043198,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2199
+ },
+ {
+  "id": "NET-00642",
+  "ts": 1773043810,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7262
+ },
+ {
+  "id": "NET-00643",
+  "ts": 1773044391,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2566
+ },
+ {
+  "id": "NET-00644",
+  "ts": 1773045014,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11876
+ },
+ {
+  "id": "NET-00645",
+  "ts": 1773045590,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13059
+ },
+ {
+  "id": "NET-00646",
+  "ts": 1773046197,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14107
+ },
+ {
+  "id": "NET-00647",
+  "ts": 1773046809,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13669
+ },
+ {
+  "id": "NET-00507",
+  "ts": 1773047021,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 41507
+ },
+ {
+  "id": "NET-00648",
+  "ts": 1773047393,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7121
+ },
+ {
+  "id": "NET-00649",
+  "ts": 1773047999,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17302
+ },
+ {
+  "id": "NET-00505",
+  "ts": 1773048108,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 53807
+ },
+ {
+  "id": "NET-00650",
+  "ts": 1773048594,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18015
+ },
+ {
+  "id": "NET-00527",
+  "ts": 1773048970,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 84306
+ },
+ {
+  "id": "NET-00519",
+  "ts": 1773049065,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3554
+ },
+ {
+  "id": "NET-00542",
+  "ts": 1773049147,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 88980
+ },
+ {
+  "id": "NET-00500",
+  "ts": 1773049149,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3211
+ },
+ {
+  "id": "NET-00651",
+  "ts": 1773049190,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3707
+ },
+ {
+  "id": "NET-00532",
+  "ts": 1773049228,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 660
+ },
+ {
+  "id": "NET-00652",
+  "ts": 1773049809,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3586
+ },
+ {
+  "id": "NET-00653",
+  "ts": 1773050397,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6913
+ },
+ {
+  "id": "NET-00543",
+  "ts": 1773050873,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 47851
+ },
+ {
+  "id": "NET-00654",
+  "ts": 1773051001,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11525
+ },
+ {
+  "id": "NET-00524",
+  "ts": 1773051017,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 27856
+ },
+ {
+  "id": "NET-00499",
+  "ts": 1773051280,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3260
+ },
+ {
+  "id": "NET-00497",
+  "ts": 1773051333,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3455
+ },
+ {
+  "id": "NET-00655",
+  "ts": 1773051584,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11745
+ },
+ {
+  "id": "NET-00521",
+  "ts": 1773051642,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2673
+ },
+ {
+  "id": "NET-00525",
+  "ts": 1773051796,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 22036
+ },
+ {
+  "id": "NET-00656",
+  "ts": 1773052206,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11043
+ },
+ {
+  "id": "NET-00657",
+  "ts": 1773052797,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14962
+ },
+ {
+  "id": "NET-00658",
+  "ts": 1773053386,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15545
+ },
+ {
+  "id": "NET-00533",
+  "ts": 1773053935,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2299
+ },
+ {
+  "id": "NET-00659",
+  "ts": 1773053994,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2387
+ },
+ {
+  "id": "NET-00660",
+  "ts": 1773054609,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12552
+ },
+ {
+  "id": "NET-00502",
+  "ts": 1773054667,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1913
+ },
+ {
+  "id": "NET-00661",
+  "ts": 1773055204,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15252
+ },
+ {
+  "id": "NET-00544",
+  "ts": 1773055734,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 87990
+ },
+ {
+  "id": "NET-00662",
+  "ts": 1773055790,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2879
+ },
+ {
+  "id": "NET-00511",
+  "ts": 1773055794,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00512",
+  "ts": 1773055794,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00513",
+  "ts": 1773055795,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00514",
+  "ts": 1773055795,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00498",
+  "ts": 1773056142,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 715
+ },
+ {
+  "id": "NET-00510",
+  "ts": 1773056249,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 3013
+ },
+ {
+  "id": "NET-00538",
+  "ts": 1773056295,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1663
+ },
+ {
+  "id": "NET-00663",
+  "ts": 1773056383,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14310
+ },
+ {
+  "id": "NET-00520",
+  "ts": 1773056577,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3691
+ },
+ {
+  "id": "NET-00664",
+  "ts": 1773056994,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6242
+ },
+ {
+  "id": "NET-00535",
+  "ts": 1773057538,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2086
+ },
+ {
+  "id": "NET-00665",
+  "ts": 1773057618,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5678
+ },
+ {
+  "id": "NET-00496",
+  "ts": 1773057634,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1896
+ },
+ {
+  "id": "NET-00546",
+  "ts": 1773057649,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1240
+ },
+ {
+  "id": "NET-00666",
+  "ts": 1773058213,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15358
+ },
+ {
+  "id": "NET-00536",
+  "ts": 1773058572,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3280
+ },
+ {
+  "id": "NET-00667",
+  "ts": 1773058781,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3203
+ },
+ {
+  "id": "NET-00501",
+  "ts": 1773059011,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2196
+ },
+ {
+  "id": "NET-00503",
+  "ts": 1773059181,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3277
+ },
+ {
+  "id": "NET-00518",
+  "ts": 1773059347,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2646
+ },
+ {
+  "id": "NET-00517",
+  "ts": 1773059377,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1496
+ },
+ {
+  "id": "NET-00668",
+  "ts": 1773059389,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13003
+ },
+ {
+  "id": "NET-00548",
+  "ts": 1773059404,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1992
+ },
+ {
+  "id": "NET-00531",
+  "ts": 1773059775,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3425
+ },
+ {
+  "id": "NET-00669",
+  "ts": 1773059994,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19587
+ },
+ {
+  "id": "NET-00528",
+  "ts": 1773060126,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2342
+ },
+ {
+  "id": "NET-00670",
+  "ts": 1773060581,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6027
+ },
+ {
+  "id": "NET-00671",
+  "ts": 1773061207,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13155
+ },
+ {
+  "id": "NET-00555",
+  "ts": 1773061283,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 56874
+ },
+ {
+  "id": "NET-00522",
+  "ts": 1773061486,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1938
+ },
+ {
+  "id": "NET-00672",
+  "ts": 1773061794,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3519
+ },
+ {
+  "id": "NET-00534",
+  "ts": 1773061893,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1990
+ },
+ {
+  "id": "NET-00551",
+  "ts": 1773062179,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3812
+ },
+ {
+  "id": "NET-00673",
+  "ts": 1773062402,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18349
+ },
+ {
+  "id": "NET-00560",
+  "ts": 1773062770,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 15446
+ },
+ {
+  "id": "NET-00674",
+  "ts": 1773062994,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11301
+ },
+ {
+  "id": "NET-00567",
+  "ts": 1773063310,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00568",
+  "ts": 1773063310,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00569",
+  "ts": 1773063311,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00570",
+  "ts": 1773063311,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00571",
+  "ts": 1773063312,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00572",
+  "ts": 1773063312,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00675",
+  "ts": 1773063605,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9179
+ },
+ {
+  "id": "NET-00537",
+  "ts": 1773064019,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 769
+ },
+ {
+  "id": "NET-00676",
+  "ts": 1773064218,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1849
+ },
+ {
+  "id": "NET-00530",
+  "ts": 1773064224,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 753
+ },
+ {
+  "id": "NET-00550",
+  "ts": 1773064385,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1458
+ },
+ {
+  "id": "NET-00677",
+  "ts": 1773064809,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17352
+ },
+ {
+  "id": "NET-00559",
+  "ts": 1773065265,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 50655
+ },
+ {
+  "id": "NET-00678",
+  "ts": 1773065400,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19404
+ },
+ {
+  "id": "NET-00545",
+  "ts": 1773065863,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2946
+ },
+ {
+  "id": "NET-00561",
+  "ts": 1773065971,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00562",
+  "ts": 1773065971,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00563",
+  "ts": 1773065972,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00564",
+  "ts": 1773065972,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00565",
+  "ts": 1773065973,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00566",
+  "ts": 1773065973,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00679",
+  "ts": 1773065984,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9529
+ },
+ {
+  "id": "NET-00549",
+  "ts": 1773066279,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2319
+ },
+ {
+  "id": "NET-00504",
+  "ts": 1773066340,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2658
+ },
+ {
+  "id": "NET-00680",
+  "ts": 1773066608,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8031
+ },
+ {
+  "id": "NET-00516",
+  "ts": 1773066660,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 860
+ },
+ {
+  "id": "NET-00681",
+  "ts": 1773067219,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10357
+ },
+ {
+  "id": "NET-00539",
+  "ts": 1773067643,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 88057
+ },
+ {
+  "id": "NET-00523",
+  "ts": 1773067748,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1467
+ },
+ {
+  "id": "NET-00682",
+  "ts": 1773067807,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17095
+ },
+ {
+  "id": "NET-00683",
+  "ts": 1773068388,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5447
+ },
+ {
+  "id": "NET-00526",
+  "ts": 1773068694,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 87918
+ },
+ {
+  "id": "NET-00509",
+  "ts": 1773068807,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 39938
+ },
+ {
+  "id": "NET-00554",
+  "ts": 1773068959,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 52052
+ },
+ {
+  "id": "NET-00684",
+  "ts": 1773069014,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15812
+ },
+ {
+  "id": "NET-00552",
+  "ts": 1773069389,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2006
+ },
+ {
+  "id": "NET-00685",
+  "ts": 1773069586,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15585
+ },
+ {
+  "id": "NET-00557",
+  "ts": 1773069876,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 20140
+ },
+ {
+  "id": "NET-00515",
+  "ts": 1773069878,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3907
+ },
+ {
+  "id": "NET-00686",
+  "ts": 1773070219,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11472
+ },
+ {
+  "id": "NET-00547",
+  "ts": 1773070742,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3453
+ },
+ {
+  "id": "NET-00687",
+  "ts": 1773070806,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3127
+ },
+ {
+  "id": "NET-00688",
+  "ts": 1773071401,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10514
+ },
+ {
+  "id": "NET-00558",
+  "ts": 1773071942,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8839
+ },
+ {
+  "id": "NET-00541",
+  "ts": 1773071950,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 45694
+ },
+ {
+  "id": "NET-00689",
+  "ts": 1773072015,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6161
+ },
+ {
+  "id": "NET-00690",
+  "ts": 1773072608,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6704
+ },
+ {
+  "id": "NET-00529",
+  "ts": 1773072980,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1816
+ },
+ {
+  "id": "NET-00691",
+  "ts": 1773073211,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17670
+ },
+ {
+  "id": "NET-00692",
+  "ts": 1773073788,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7585
+ },
+ {
+  "id": "NET-00508",
+  "ts": 1773074025,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 19987
+ },
+ {
+  "id": "NET-00693",
+  "ts": 1773074411,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8757
+ },
+ {
+  "id": "NET-00540",
+  "ts": 1773074575,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 80997
+ },
+ {
+  "id": "NET-00556",
+  "ts": 1773074628,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 28174
+ },
+ {
+  "id": "NET-00694",
+  "ts": 1773075011,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1861
+ },
+ {
+  "id": "NET-00553",
+  "ts": 1773075151,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 62513
+ },
+ {
+  "id": "NET-00506",
+  "ts": 1773075152,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 9180
+ },
+ {
+  "id": "NET-00695",
+  "ts": 1773075594,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19752
+ },
+ {
+  "id": "NET-00696",
+  "ts": 1773076194,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19076
+ },
+ {
+  "id": "NET-00697",
+  "ts": 1773076785,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3825
+ },
+ {
+  "id": "NET-00698",
+  "ts": 1773077382,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14046
+ },
+ {
+  "id": "NET-00699",
+  "ts": 1773078019,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16684
+ },
+ {
+  "id": "NET-00700",
+  "ts": 1773078601,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14416
+ },
+ {
+  "id": "NET-00701",
+  "ts": 1773079212,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3416
+ },
+ {
+  "id": "NET-00702",
+  "ts": 1773079785,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11388
+ },
+ {
+  "id": "NET-00703",
+  "ts": 1773080405,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15744
+ },
+ {
+  "id": "NET-00704",
+  "ts": 1773080998,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17952
+ },
+ {
+  "id": "NET-00705",
+  "ts": 1773081593,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19065
+ },
+ {
+  "id": "NET-00706",
+  "ts": 1773082205,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6962
+ },
+ {
+  "id": "NET-00707",
+  "ts": 1773082810,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5228
+ },
+ {
+  "id": "NET-00708",
+  "ts": 1773083397,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2815
+ },
+ {
+  "id": "NET-00709",
+  "ts": 1773084013,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17977
+ },
+ {
+  "id": "NET-00710",
+  "ts": 1773084586,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6395
+ },
+ {
+  "id": "NET-00711",
+  "ts": 1773085186,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8388
+ },
+ {
+  "id": "NET-00712",
+  "ts": 1773085793,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18003
+ },
+ {
+  "id": "NET-00713",
+  "ts": 1773086415,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3584
+ },
+ {
+  "id": "NET-00714",
+  "ts": 1773086990,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19049
+ },
+ {
+  "id": "NET-00715",
+  "ts": 1773087590,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10922
+ },
+ {
+  "id": "NET-00716",
+  "ts": 1773088204,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4061
+ },
+ {
+  "id": "NET-00717",
+  "ts": 1773088800,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6525
+ },
+ {
+  "id": "NET-00718",
+  "ts": 1773089403,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6052
+ },
+ {
+  "id": "NET-00719",
+  "ts": 1773089986,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12063
+ },
+ {
+  "id": "NET-00720",
+  "ts": 1773090613,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19468
+ },
+ {
+  "id": "NET-00721",
+  "ts": 1773091181,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1929
+ },
+ {
+  "id": "NET-00722",
+  "ts": 1773091783,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19899
+ },
+ {
+  "id": "NET-00723",
+  "ts": 1773092390,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7907
+ },
+ {
+  "id": "NET-00724",
+  "ts": 1773093010,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14650
+ },
+ {
+  "id": "NET-00725",
+  "ts": 1773093604,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1992
+ },
+ {
+  "id": "NET-00726",
+  "ts": 1773094199,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18877
+ },
+ {
+  "id": "NET-00727",
+  "ts": 1773094791,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10899
+ },
+ {
+  "id": "NET-00728",
+  "ts": 1773095399,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14306
+ },
+ {
+  "id": "NET-00729",
+  "ts": 1773095991,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3391
+ },
+ {
+  "id": "NET-00730",
+  "ts": 1773096607,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6179
+ },
+ {
+  "id": "NET-00731",
+  "ts": 1773097197,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16867
+ },
+ {
+  "id": "NET-00732",
+  "ts": 1773097798,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12147
+ },
+ {
+  "id": "NET-00733",
+  "ts": 1773098404,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11242
+ },
+ {
+  "id": "NET-00734",
+  "ts": 1773099014,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11463
+ },
+ {
+  "id": "NET-00735",
+  "ts": 1773099609,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12317
+ },
+ {
+  "id": "NET-00736",
+  "ts": 1773100219,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5284
+ },
+ {
+  "id": "NET-00843",
+  "ts": 1773100794,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13533
+ },
+ {
+  "id": "NET-00844",
+  "ts": 1773101397,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13369
+ },
+ {
+  "id": "NET-00845",
+  "ts": 1773101995,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18671
+ },
+ {
+  "id": "NET-00846",
+  "ts": 1773102585,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12395
+ },
+ {
+  "id": "NET-00847",
+  "ts": 1773103184,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18604
+ },
+ {
+  "id": "NET-00848",
+  "ts": 1773103795,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5172
+ },
+ {
+  "id": "NET-00849",
+  "ts": 1773104409,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8297
+ },
+ {
+  "id": "NET-00823",
+  "ts": 1773104866,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00824",
+  "ts": 1773104866,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00825",
+  "ts": 1773104886,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00826",
+  "ts": 1773104886,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00827",
+  "ts": 1773104906,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00828",
+  "ts": 1773104906,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00829",
+  "ts": 1773104926,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00830",
+  "ts": 1773104926,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00831",
+  "ts": 1773104946,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00832",
+  "ts": 1773104946,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00833",
+  "ts": 1773104966,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00834",
+  "ts": 1773104966,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00835",
+  "ts": 1773104986,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00836",
+  "ts": 1773104986,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00837",
+  "ts": 1773105006,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00838",
+  "ts": 1773105006,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00850",
+  "ts": 1773105013,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1744
+ },
+ {
+  "id": "NET-00839",
+  "ts": 1773105026,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00840",
+  "ts": 1773105026,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00841",
+  "ts": 1773105046,
+  "host": "SRV-BACKUP-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00842",
+  "ts": 1773105046,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.3.41",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 400000
+ },
+ {
+  "id": "NET-00851",
+  "ts": 1773105619,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16171
+ },
+ {
+  "id": "NET-00852",
+  "ts": 1773106206,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18840
+ },
+ {
+  "id": "NET-00853",
+  "ts": 1773106796,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13428
+ },
+ {
+  "id": "NET-00854",
+  "ts": 1773107412,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9110
+ },
+ {
+  "id": "NET-00855",
+  "ts": 1773107998,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6083
+ },
+ {
+  "id": "NET-00856",
+  "ts": 1773108591,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4697
+ },
+ {
+  "id": "NET-00857",
+  "ts": 1773109181,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14737
+ },
+ {
+  "id": "NET-00858",
+  "ts": 1773109804,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1512
+ },
+ {
+  "id": "NET-00859",
+  "ts": 1773110389,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3204
+ },
+ {
+  "id": "NET-00860",
+  "ts": 1773110984,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2100
+ },
+ {
+  "id": "NET-00861",
+  "ts": 1773111597,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2595
+ },
+ {
+  "id": "NET-00862",
+  "ts": 1773112189,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2449
+ },
+ {
+  "id": "NET-00863",
+  "ts": 1773112796,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8678
+ },
+ {
+  "id": "NET-00864",
+  "ts": 1773113401,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2849
+ },
+ {
+  "id": "NET-00865",
+  "ts": 1773113985,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10478
+ },
+ {
+  "id": "NET-00866",
+  "ts": 1773114589,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19877
+ },
+ {
+  "id": "NET-00867",
+  "ts": 1773115192,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11507
+ },
+ {
+  "id": "NET-00868",
+  "ts": 1773115789,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5694
+ },
+ {
+  "id": "NET-00869",
+  "ts": 1773116419,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18080
+ },
+ {
+  "id": "NET-00870",
+  "ts": 1773116988,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10846
+ },
+ {
+  "id": "NET-00871",
+  "ts": 1773117591,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19242
+ },
+ {
+  "id": "NET-00872",
+  "ts": 1773118217,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6738
+ },
+ {
+  "id": "NET-00873",
+  "ts": 1773118805,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14998
+ },
+ {
+  "id": "NET-00874",
+  "ts": 1773119402,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2536
+ },
+ {
+  "id": "NET-00875",
+  "ts": 1773120018,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13489
+ },
+ {
+  "id": "NET-00876",
+  "ts": 1773120611,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11444
+ },
+ {
+  "id": "NET-00877",
+  "ts": 1773121207,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14377
+ },
+ {
+  "id": "NET-00878",
+  "ts": 1773121785,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13335
+ },
+ {
+  "id": "NET-00879",
+  "ts": 1773122387,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18626
+ },
+ {
+  "id": "NET-00880",
+  "ts": 1773122998,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8384
+ },
+ {
+  "id": "NET-00881",
+  "ts": 1773123592,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5730
+ },
+ {
+  "id": "NET-00882",
+  "ts": 1773124212,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2888
+ },
+ {
+  "id": "NET-00883",
+  "ts": 1773124802,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14648
+ },
+ {
+  "id": "NET-00884",
+  "ts": 1773125402,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5393
+ },
+ {
+  "id": "NET-00885",
+  "ts": 1773125995,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9355
+ },
+ {
+  "id": "NET-00886",
+  "ts": 1773126588,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3590
+ },
+ {
+  "id": "NET-00887",
+  "ts": 1773127216,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13159
+ },
+ {
+  "id": "NET-00888",
+  "ts": 1773127783,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7241
+ },
+ {
+  "id": "NET-00889",
+  "ts": 1773128382,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13359
+ },
+ {
+  "id": "NET-00890",
+  "ts": 1773129006,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2295
+ },
+ {
+  "id": "NET-00891",
+  "ts": 1773129614,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7165
+ },
+ {
+  "id": "NET-00892",
+  "ts": 1773130212,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19312
+ },
+ {
+  "id": "NET-00893",
+  "ts": 1773130788,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7844
+ },
+ {
+  "id": "NET-00894",
+  "ts": 1773131414,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11910
+ },
+ {
+  "id": "NET-00895",
+  "ts": 1773131992,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1502
+ },
+ {
+  "id": "NET-00896",
+  "ts": 1773132588,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7226
+ },
+ {
+  "id": "NET-00897",
+  "ts": 1773133218,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4844
+ },
+ {
+  "id": "NET-00777",
+  "ts": 1773133466,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1872
+ },
+ {
+  "id": "NET-00741",
+  "ts": 1773133679,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3259
+ },
+ {
+  "id": "NET-00898",
+  "ts": 1773133809,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16693
+ },
+ {
+  "id": "NET-00749",
+  "ts": 1773134109,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 16404
+ },
+ {
+  "id": "NET-00764",
+  "ts": 1773134411,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1918
+ },
+ {
+  "id": "NET-00899",
+  "ts": 1773134416,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7701
+ },
+ {
+  "id": "NET-00745",
+  "ts": 1773134679,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1198
+ },
+ {
+  "id": "NET-00773",
+  "ts": 1773134711,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 56172
+ },
+ {
+  "id": "NET-00806",
+  "ts": 1773134862,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 62604
+ },
+ {
+  "id": "NET-00900",
+  "ts": 1773134995,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8842
+ },
+ {
+  "id": "NET-00901",
+  "ts": 1773135602,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10275
+ },
+ {
+  "id": "NET-00902",
+  "ts": 1773136195,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18486
+ },
+ {
+  "id": "NET-00995",
+  "ts": 1773136198,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00996",
+  "ts": 1773136198,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00997",
+  "ts": 1773136198,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00998",
+  "ts": 1773136198,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00769",
+  "ts": 1773136345,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 78917
+ },
+ {
+  "id": "NET-00742",
+  "ts": 1773136356,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2890
+ },
+ {
+  "id": "NET-00762",
+  "ts": 1773136709,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2116
+ },
+ {
+  "id": "NET-00903",
+  "ts": 1773136805,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11106
+ },
+ {
+  "id": "NET-00987",
+  "ts": 1773136918,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 15000
+ },
+ {
+  "id": "NET-00988",
+  "ts": 1773136918,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 15000
+ },
+ {
+  "id": "NET-00989",
+  "ts": 1773136918,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 15000
+ },
+ {
+  "id": "NET-00990",
+  "ts": 1773136918,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 15000
+ },
+ {
+  "id": "NET-00991",
+  "ts": 1773136918,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 15000
+ },
+ {
+  "id": "NET-00992",
+  "ts": 1773136918,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 15000
+ },
+ {
+  "id": "NET-00993",
+  "ts": 1773136918,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 15000
+ },
+ {
+  "id": "NET-00994",
+  "ts": 1773136918,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 15000
+ },
+ {
+  "id": "NET-00904",
+  "ts": 1773137390,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17803
+ },
+ {
+  "id": "NET-00748",
+  "ts": 1773137455,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 33745
+ },
+ {
+  "id": "NET-00781",
+  "ts": 1773137879,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3155
+ },
+ {
+  "id": "NET-00905",
+  "ts": 1773138015,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16270
+ },
+ {
+  "id": "NET-00785",
+  "ts": 1773138254,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 85719
+ },
+ {
+  "id": "NET-00906",
+  "ts": 1773138583,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16384
+ },
+ {
+  "id": "NET-00750",
+  "ts": 1773138694,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 59807
+ },
+ {
+  "id": "NET-00780",
+  "ts": 1773138752,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1854
+ },
+ {
+  "id": "NET-00907",
+  "ts": 1773139210,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11493
+ },
+ {
+  "id": "NET-01005",
+  "ts": 1773139260,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01006",
+  "ts": 1773139260,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01007",
+  "ts": 1773139262,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01008",
+  "ts": 1773139262,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01009",
+  "ts": 1773139264,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01010",
+  "ts": 1773139264,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01011",
+  "ts": 1773139266,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01012",
+  "ts": 1773139266,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01013",
+  "ts": 1773139268,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01014",
+  "ts": 1773139268,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.21",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 20000
+ },
+ {
+  "id": "NET-01015",
+  "ts": 1773139440,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.41",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 600
+ },
+ {
+  "id": "NET-01016",
+  "ts": 1773139447,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.41",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 600
+ },
+ {
+  "id": "NET-01017",
+  "ts": 1773139454,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.41",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 600
+ },
+ {
+  "id": "NET-01018",
+  "ts": 1773139461,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.41",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 600
+ },
+ {
+  "id": "NET-01019",
+  "ts": 1773139468,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.41",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 600
+ },
+ {
+  "id": "NET-00772",
+  "ts": 1773139699,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 32518
+ },
+ {
+  "id": "NET-00908",
+  "ts": 1773139816,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13147
+ },
+ {
+  "id": "NET-00770",
+  "ts": 1773140091,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8653
+ },
+ {
+  "id": "NET-00796",
+  "ts": 1773140327,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2652
+ },
+ {
+  "id": "NET-00909",
+  "ts": 1773140392,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2498
+ },
+ {
+  "id": "NET-00999",
+  "ts": 1773140395,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-01000",
+  "ts": 1773140395,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-01001",
+  "ts": 1773140395,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-01002",
+  "ts": 1773140395,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-01003",
+  "ts": 1773140395,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-01004",
+  "ts": 1773140395,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00809",
+  "ts": 1773140528,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 2395
+ },
+ {
+  "id": "NET-00782",
+  "ts": 1773140609,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 557
+ },
+ {
+  "id": "NET-01020",
+  "ts": 1773141000,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "203.0.113.50",
+  "dst_port": 443,
+  "proto": "tcp",
+  "bytes_out": 120000000
+ },
+ {
+  "id": "NET-00910",
+  "ts": 1773141002,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8250
+ },
+ {
+  "id": "NET-00767",
+  "ts": 1773141008,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 75664
+ },
+ {
+  "id": "NET-01021",
+  "ts": 1773141180,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "203.0.113.50",
+  "dst_port": 443,
+  "proto": "tcp",
+  "bytes_out": 60000000
+ },
+ {
+  "id": "NET-00778",
+  "ts": 1773141395,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1049
+ },
+ {
+  "id": "NET-00759",
+  "ts": 1773141523,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3327
+ },
+ {
+  "id": "NET-00911",
+  "ts": 1773141609,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1531
+ },
+ {
+  "id": "NET-00743",
+  "ts": 1773142061,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2944
+ },
+ {
+  "id": "NET-00789",
+  "ts": 1773142156,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3116
+ },
+ {
+  "id": "NET-00912",
+  "ts": 1773142190,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19977
+ },
+ {
+  "id": "NET-00751",
+  "ts": 1773142234,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 21848
+ },
+ {
+  "id": "NET-00737",
+  "ts": 1773142645,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1165
+ },
+ {
+  "id": "NET-00754",
+  "ts": 1773142702,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00755",
+  "ts": 1773142702,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00756",
+  "ts": 1773142702,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00757",
+  "ts": 1773142702,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 8000
+ },
+ {
+  "id": "NET-00774",
+  "ts": 1773142712,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 63918
+ },
+ {
+  "id": "NET-00913",
+  "ts": 1773142808,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10672
+ },
+ {
+  "id": "NET-00739",
+  "ts": 1773142887,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3402
+ },
+ {
+  "id": "NET-00761",
+  "ts": 1773143245,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1678
+ },
+ {
+  "id": "NET-00914",
+  "ts": 1773143386,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11809
+ },
+ {
+  "id": "NET-00915",
+  "ts": 1773143989,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19670
+ },
+ {
+  "id": "NET-00738",
+  "ts": 1773144517,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2931
+ },
+ {
+  "id": "NET-00916",
+  "ts": 1773144613,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17361
+ },
+ {
+  "id": "NET-00788",
+  "ts": 1773144743,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 14502
+ },
+ {
+  "id": "NET-00753",
+  "ts": 1773145018,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 82147
+ },
+ {
+  "id": "NET-00752",
+  "ts": 1773145093,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 28724
+ },
+ {
+  "id": "NET-00805",
+  "ts": 1773145164,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 75912
+ },
+ {
+  "id": "NET-00917",
+  "ts": 1773145202,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12061
+ },
+ {
+  "id": "NET-00918",
+  "ts": 1773145790,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17011
+ },
+ {
+  "id": "NET-00803",
+  "ts": 1773146029,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 9292
+ },
+ {
+  "id": "NET-00797",
+  "ts": 1773146066,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 819
+ },
+ {
+  "id": "NET-00804",
+  "ts": 1773146258,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 69272
+ },
+ {
+  "id": "NET-00919",
+  "ts": 1773146418,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17075
+ },
+ {
+  "id": "NET-00744",
+  "ts": 1773146868,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3454
+ },
+ {
+  "id": "NET-00792",
+  "ts": 1773146971,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3562
+ },
+ {
+  "id": "NET-00766",
+  "ts": 1773146997,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3891
+ },
+ {
+  "id": "NET-00920",
+  "ts": 1773146998,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12540
+ },
+ {
+  "id": "NET-00776",
+  "ts": 1773147467,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 653
+ },
+ {
+  "id": "NET-00921",
+  "ts": 1773147586,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18909
+ },
+ {
+  "id": "NET-00787",
+  "ts": 1773148040,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 13368
+ },
+ {
+  "id": "NET-00922",
+  "ts": 1773148199,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18764
+ },
+ {
+  "id": "NET-00800",
+  "ts": 1773148655,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1843
+ },
+ {
+  "id": "NET-00795",
+  "ts": 1773148680,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 3620
+ },
+ {
+  "id": "NET-00923",
+  "ts": 1773148819,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2924
+ },
+ {
+  "id": "NET-00924",
+  "ts": 1773149400,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3435
+ },
+ {
+  "id": "NET-00740",
+  "ts": 1773149412,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3841
+ },
+ {
+  "id": "NET-00811",
+  "ts": 1773149494,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00812",
+  "ts": 1773149494,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00813",
+  "ts": 1773149495,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00814",
+  "ts": 1773149495,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00815",
+  "ts": 1773149496,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00816",
+  "ts": 1773149496,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.22",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00925",
+  "ts": 1773150017,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2589
+ },
+ {
+  "id": "NET-00926",
+  "ts": 1773150610,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14513
+ },
+ {
+  "id": "NET-00817",
+  "ts": 1773150851,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00818",
+  "ts": 1773150851,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00819",
+  "ts": 1773150852,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00820",
+  "ts": 1773150852,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00821",
+  "ts": 1773150853,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00822",
+  "ts": 1773150853,
+  "host": "SRV-FILE-01",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 3389,
+  "proto": "tcp",
+  "bytes_out": 9000
+ },
+ {
+  "id": "NET-00791",
+  "ts": 1773150901,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1047
+ },
+ {
+  "id": "NET-00927",
+  "ts": 1773151185,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8583
+ },
+ {
+  "id": "NET-00746",
+  "ts": 1773151315,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 83230
+ },
+ {
+  "id": "NET-00928",
+  "ts": 1773151782,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5948
+ },
+ {
+  "id": "NET-00929",
+  "ts": 1773152380,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 17571
+ },
+ {
+  "id": "NET-00771",
+  "ts": 1773152491,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 71604
+ },
+ {
+  "id": "NET-00807",
+  "ts": 1773152575,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 42392
+ },
+ {
+  "id": "NET-00784",
+  "ts": 1773152622,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 27318
+ },
+ {
+  "id": "NET-00802",
+  "ts": 1773152792,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 872
+ },
+ {
+  "id": "NET-00930",
+  "ts": 1773152998,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2980
+ },
+ {
+  "id": "NET-00768",
+  "ts": 1773153249,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 19992
+ },
+ {
+  "id": "NET-00794",
+  "ts": 1773153415,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3602
+ },
+ {
+  "id": "NET-00760",
+  "ts": 1773153503,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2465
+ },
+ {
+  "id": "NET-00931",
+  "ts": 1773153604,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16833
+ },
+ {
+  "id": "NET-00808",
+  "ts": 1773154030,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 53897
+ },
+ {
+  "id": "NET-00932",
+  "ts": 1773154206,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1515
+ },
+ {
+  "id": "NET-00810",
+  "ts": 1773154679,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 77800
+ },
+ {
+  "id": "NET-00933",
+  "ts": 1773154780,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19076
+ },
+ {
+  "id": "NET-00934",
+  "ts": 1773155396,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1548
+ },
+ {
+  "id": "NET-00747",
+  "ts": 1773155508,
+  "host": "WS-ALICE-01",
+  "src_ip": "10.10.1.11",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 51832
+ },
+ {
+  "id": "NET-00783",
+  "ts": 1773155974,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 76420
+ },
+ {
+  "id": "NET-00935",
+  "ts": 1773156001,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10002
+ },
+ {
+  "id": "NET-00936",
+  "ts": 1773156601,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10394
+ },
+ {
+  "id": "NET-00763",
+  "ts": 1773156769,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 1689
+ },
+ {
+  "id": "NET-00799",
+  "ts": 1773157068,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 2845
+ },
+ {
+  "id": "NET-00937",
+  "ts": 1773157180,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15109
+ },
+ {
+  "id": "NET-00779",
+  "ts": 1773157710,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 1617
+ },
+ {
+  "id": "NET-00801",
+  "ts": 1773157809,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 976
+ },
+ {
+  "id": "NET-00938",
+  "ts": 1773157812,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6874
+ },
+ {
+  "id": "NET-00939",
+  "ts": 1773158384,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4156
+ },
+ {
+  "id": "NET-00940",
+  "ts": 1773159000,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8896
+ },
+ {
+  "id": "NET-00786",
+  "ts": 1773159034,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.2.21",
+  "dst_port": 445,
+  "proto": "tcp",
+  "bytes_out": 58059
+ },
+ {
+  "id": "NET-00790",
+  "ts": 1773159584,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2005
+ },
+ {
+  "id": "NET-00941",
+  "ts": 1773159587,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18250
+ },
+ {
+  "id": "NET-00798",
+  "ts": 1773159616,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 88,
+  "proto": "tcp",
+  "bytes_out": 752
+ },
+ {
+  "id": "NET-00765",
+  "ts": 1773159811,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3561
+ },
+ {
+  "id": "NET-00942",
+  "ts": 1773160190,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12614
+ },
+ {
+  "id": "NET-00758",
+  "ts": 1773160314,
+  "host": "WS-BOB-02",
+  "src_ip": "10.10.1.12",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3658
+ },
+ {
+  "id": "NET-00943",
+  "ts": 1773160790,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14005
+ },
+ {
+  "id": "NET-00944",
+  "ts": 1773161383,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14304
+ },
+ {
+  "id": "NET-00793",
+  "ts": 1773161678,
+  "host": "WS-DAVE-04",
+  "src_ip": "10.10.1.14",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 2203
+ },
+ {
+  "id": "NET-00775",
+  "ts": 1773161918,
+  "host": "WS-CAROL-03",
+  "src_ip": "10.10.1.13",
+  "dst_ip": "10.10.3.10",
+  "dst_port": 389,
+  "proto": "tcp",
+  "bytes_out": 3727
+ },
+ {
+  "id": "NET-00945",
+  "ts": 1773161998,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8969
+ },
+ {
+  "id": "NET-00946",
+  "ts": 1773162619,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8400
+ },
+ {
+  "id": "NET-00947",
+  "ts": 1773163191,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3641
+ },
+ {
+  "id": "NET-00948",
+  "ts": 1773163806,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2038
+ },
+ {
+  "id": "NET-00949",
+  "ts": 1773164383,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13427
+ },
+ {
+  "id": "NET-00950",
+  "ts": 1773164995,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 16597
+ },
+ {
+  "id": "NET-00951",
+  "ts": 1773165582,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 1309
+ },
+ {
+  "id": "NET-00952",
+  "ts": 1773166208,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3709
+ },
+ {
+  "id": "NET-00953",
+  "ts": 1773166799,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15218
+ },
+ {
+  "id": "NET-00954",
+  "ts": 1773167405,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11855
+ },
+ {
+  "id": "NET-00955",
+  "ts": 1773168002,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 4124
+ },
+ {
+  "id": "NET-00956",
+  "ts": 1773168615,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2394
+ },
+ {
+  "id": "NET-00957",
+  "ts": 1773169189,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19572
+ },
+ {
+  "id": "NET-00958",
+  "ts": 1773169799,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 2525
+ },
+ {
+  "id": "NET-00959",
+  "ts": 1773170416,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10187
+ },
+ {
+  "id": "NET-00960",
+  "ts": 1773171015,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 19465
+ },
+ {
+  "id": "NET-00961",
+  "ts": 1773171606,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6877
+ },
+ {
+  "id": "NET-00962",
+  "ts": 1773172217,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11305
+ },
+ {
+  "id": "NET-00963",
+  "ts": 1773172780,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 7788
+ },
+ {
+  "id": "NET-00964",
+  "ts": 1773173403,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 14051
+ },
+ {
+  "id": "NET-00965",
+  "ts": 1773174017,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10806
+ },
+ {
+  "id": "NET-00966",
+  "ts": 1773174586,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 8879
+ },
+ {
+  "id": "NET-00967",
+  "ts": 1773175202,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13751
+ },
+ {
+  "id": "NET-00968",
+  "ts": 1773175807,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 18713
+ },
+ {
+  "id": "NET-00969",
+  "ts": 1773176393,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 5585
+ },
+ {
+  "id": "NET-00970",
+  "ts": 1773177011,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3569
+ },
+ {
+  "id": "NET-00971",
+  "ts": 1773177600,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12333
+ },
+ {
+  "id": "NET-00972",
+  "ts": 1773178182,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15322
+ },
+ {
+  "id": "NET-00973",
+  "ts": 1773178789,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3490
+ },
+ {
+  "id": "NET-00974",
+  "ts": 1773179393,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13999
+ },
+ {
+  "id": "NET-00975",
+  "ts": 1773180018,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11694
+ },
+ {
+  "id": "NET-00976",
+  "ts": 1773180581,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 9956
+ },
+ {
+  "id": "NET-00977",
+  "ts": 1773181211,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 15763
+ },
+ {
+  "id": "NET-00978",
+  "ts": 1773181799,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 12659
+ },
+ {
+  "id": "NET-00979",
+  "ts": 1773182402,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13301
+ },
+ {
+  "id": "NET-00980",
+  "ts": 1773182997,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 13454
+ },
+ {
+  "id": "NET-00981",
+  "ts": 1773183583,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 10678
+ },
+ {
+  "id": "NET-00982",
+  "ts": 1773184211,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3408
+ },
+ {
+  "id": "NET-00983",
+  "ts": 1773184783,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6053
+ },
+ {
+  "id": "NET-00984",
+  "ts": 1773185395,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 6055
+ },
+ {
+  "id": "NET-00985",
+  "ts": 1773186009,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 11376
+ },
+ {
+  "id": "NET-00986",
+  "ts": 1773186594,
+  "host": "SRV-APP-01",
+  "src_ip": "10.10.2.22",
+  "dst_ip": "10.10.3.31",
+  "dst_port": 1433,
+  "proto": "tcp",
+  "bytes_out": 3998
+ }
+]

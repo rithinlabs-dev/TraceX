@@ -1,0 +1,10 @@
+host_id,ip,role,criticality,owner
+WS-ALICE-01,10.10.1.11,workstation,2,alice
+WS-BOB-02,10.10.1.12,workstation,2,bob
+WS-CAROL-03,10.10.1.13,workstation,3,carol
+WS-DAVE-04,10.10.1.14,workstation,2,dave
+SRV-FILE-01,10.10.2.21,file_server,4,
+SRV-APP-01,10.10.2.22,app_server,4,
+SRV-DB-01,10.10.3.31,database,5,
+SRV-BACKUP-01,10.10.3.41,backup_server,4,
+DC-01,10.10.3.10,domain_controller,5,

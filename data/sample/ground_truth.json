@@ -1,0 +1,155 @@
+{
+  "scenario": "TraceX synthetic scenario v1 (fictional)",
+  "seed": 42,
+  "telemetry_loss": 0.0,
+  "attack_event_ids": [
+    "AUTH-00043",
+    "AUTH-00046",
+    "AUTH-00047",
+    "AUTH-00048",
+    "AUTH-00049",
+    "AUTH-00050",
+    "DNS-00323",
+    "DNS-00324",
+    "DNS-00325",
+    "DNS-00326",
+    "DNS-00327",
+    "DNS-00328",
+    "DNS-00329",
+    "DNS-00330",
+    "DNS-00331",
+    "DNS-00332",
+    "DNS-00333",
+    "DNS-00334",
+    "DNS-00335",
+    "DNS-00336",
+    "DNS-00337",
+    "DNS-00338",
+    "DNS-00339",
+    "DNS-00340",
+    "DNS-00341",
+    "DNS-00342",
+    "DNS-00343",
+    "DNS-00344",
+    "DNS-00345",
+    "DNS-00346",
+    "DNS-00347",
+    "DNS-00348",
+    "DNS-00349",
+    "DNS-00350",
+    "DNS-00351",
+    "DNS-00352",
+    "DNS-00353",
+    "DNS-00354",
+    "DNS-00355",
+    "DNS-00356",
+    "DNS-00357",
+    "DNS-00358",
+    "DNS-00359",
+    "DNS-00360",
+    "DNS-00361",
+    "DNS-00362",
+    "DNS-00363",
+    "NET-00987",
+    "NET-00988",
+    "NET-00989",
+    "NET-00990",
+    "NET-00991",
+    "NET-00992",
+    "NET-00993",
+    "NET-00994",
+    "NET-01005",
+    "NET-01006",
+    "NET-01007",
+    "NET-01008",
+    "NET-01009",
+    "NET-01010",
+    "NET-01011",
+    "NET-01012",
+    "NET-01013",
+    "NET-01014",
+    "NET-01015",
+    "NET-01016",
+    "NET-01017",
+    "NET-01018",
+    "NET-01019",
+    "NET-01020",
+    "NET-01021",
+    "PROC-00074",
+    "PROC-00075",
+    "PROC-00076",
+    "PROC-00077",
+    "PROC-00078",
+    "PROC-00079",
+    "PROC-00080"
+  ],
+  "compromised_hosts": [
+    "WS-ALICE-01",
+    "SRV-FILE-01",
+    "SRV-APP-01"
+  ],
+  "confirmed_hosts_expected": [
+    "WS-ALICE-01",
+    "SRV-FILE-01"
+  ],
+  "probable_hosts_expected": [
+    "SRV-APP-01"
+  ],
+  "entry_point": "WS-ALICE-01",
+  "lateral_edges": [
+    [
+      "WS-ALICE-01",
+      "SRV-FILE-01"
+    ],
+    [
+      "SRV-FILE-01",
+      "SRV-APP-01"
+    ]
+  ],
+  "attempted_edges": [
+    [
+      "SRV-APP-01",
+      "SRV-BACKUP-01"
+    ]
+  ],
+  "benign_remote_logons": [
+    [
+      "WS-CAROL-03",
+      "SRV-APP-01"
+    ],
+    [
+      "WS-CAROL-03",
+      "SRV-FILE-01"
+    ],
+    [
+      "SRV-BACKUP-01",
+      "SRV-FILE-01"
+    ],
+    [
+      "WS-BOB-02",
+      "SRV-APP-01"
+    ],
+    [
+      "WS-ALICE-01",
+      "SRV-FILE-01"
+    ]
+  ],
+  "expected_techniques_observed": [
+    "T1059.001",
+    "T1003.001",
+    "T1021.002",
+    "T1569.002",
+    "T1560.001"
+  ],
+  "expected_techniques_inferred": [
+    "T1071",
+    "T1021.001",
+    "T1566.001",
+    "T1110"
+  ],
+  "next_targets": [
+    "SRV-BACKUP-01",
+    "DC-01"
+  ],
+  "notes": "Ground truth is authored together with the generator. Next-target truth is a designed sanity check, not independent validation. SRV-DB-01 and DC-01 emit no telemetry."
+}

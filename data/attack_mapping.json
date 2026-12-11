@@ -1,0 +1,220 @@
+{
+  "schema": "tracex-attack-mapping/1",
+  "mapping_version": "1.0.0",
+  "attack_framework": "MITRE ATT&CK Enterprise (technique IDs and names transcribed by hand; verify against the current ATT&CK release before external use)",
+  "notes": "Each rule maps one specific, testable behaviour to a technique. 'status' is the maximum evidence level the rule can claim: 'observed' means the log directly records the behaviour; 'inferred' means the behaviour is a reasoned conclusion. Rules with technique_id=null are tactic-level inferences only because the evidence cannot identify a technique. Behaviours with no rule here are deliberately NOT mapped.",
+  "tactics": {
+    "Initial Access": "TA0001",
+    "Execution": "TA0002",
+    "Persistence": "TA0003",
+    "Privilege Escalation": "TA0004",
+    "Defense Evasion": "TA0005",
+    "Credential Access": "TA0006",
+    "Discovery": "TA0007",
+    "Lateral Movement": "TA0008",
+    "Collection": "TA0009",
+    "Command and Control": "TA0011",
+    "Exfiltration": "TA0010",
+    "Impact": "TA0040"
+  },
+  "rules": [
+    {
+      "rule_id": "R001",
+      "detector": "office_spawns_interpreter",
+      "params": {
+        "office": [
+          "winword.exe",
+          "excel.exe",
+          "powerpnt.exe",
+          "outlook.exe"
+        ],
+        "interpreters": [
+          "powershell.exe"
+        ]
+      },
+      "tactic": "Execution",
+      "technique_id": "T1059.001",
+      "technique_name": "Command and Scripting Interpreter: PowerShell",
+      "status": "observed",
+      "confidence": 0.8,
+      "compromise_signal": true,
+      "rationale": "powershell.exe was started by an Office application (directly or within 3 ancestor levels).",
+      "limitations": "Legitimate macros/add-ins can do this. Command-line content is not analysed."
+    },
+    {
+      "rule_id": "R002",
+      "detector": "mail_office_interpreter",
+      "params": {
+        "office": [
+          "winword.exe",
+          "excel.exe",
+          "powerpnt.exe"
+        ],
+        "mail_clients": [
+          "outlook.exe"
+        ],
+        "interpreters": [
+          "powershell.exe"
+        ]
+      },
+      "tactic": "Initial Access",
+      "technique_id": "T1566.001",
+      "technique_name": "Phishing: Spearphishing Attachment",
+      "status": "inferred",
+      "confidence": 0.45,
+      "compromise_signal": false,
+      "rationale": "Process chain mail client -> Office app -> interpreter is consistent with a malicious attachment being opened.",
+      "limitations": "No email gateway or attachment telemetry exists, so delivery is inferred only."
+    },
+    {
+      "rule_id": "R003",
+      "detector": "periodic_rare_domain",
+      "params": {},
+      "tactic": "Command and Control",
+      "technique_id": "T1071",
+      "technique_name": "Application Layer Protocol",
+      "status": "inferred",
+      "confidence": 0.55,
+      "compromise_signal": false,
+      "rationale": "One host queries a domain no other host queries, at near-constant intervals, and the domain first appeared after the baseline window.",
+      "limitations": "DNS alone cannot identify the sub-technique (web, DNS tunnelling, ...). Benign single-host periodic services are filtered only by the novelty test."
+    },
+    {
+      "rule_id": "R004",
+      "detector": "credential_dump_tool",
+      "params": {
+        "tools": [
+          "procdump.exe"
+        ],
+        "cmd_contains": [
+          "lsass"
+        ]
+      },
+      "tactic": "Credential Access",
+      "technique_id": "T1003.001",
+      "technique_name": "OS Credential Dumping: LSASS Memory",
+      "status": "observed",
+      "confidence": 0.85,
+      "compromise_signal": true,
+      "rationale": "A dump utility was run with the LSASS process as its target (command line).",
+      "limitations": "Requires command-line telemetry; without it nothing is mapped. Other dumping methods are not covered."
+    },
+    {
+      "rule_id": "R005",
+      "detector": "remote_service_exec",
+      "params": {
+        "artifacts": [
+          "psexesvc.exe",
+          "paexec.exe",
+          "remcom.exe"
+        ]
+      },
+      "tactic": "Execution",
+      "technique_id": "T1569.002",
+      "technique_name": "System Services: Service Execution",
+      "status": "observed",
+      "confidence": 0.7,
+      "compromise_signal": false,
+      "rationale": "A remote-service-execution helper process started on a host.",
+      "limitations": "Administrators use these tools legitimately; lateral-movement scoring decides whether it is suspicious."
+    },
+    {
+      "rule_id": "R006",
+      "detector": "archive_staging",
+      "params": {
+        "archivers": [
+          "7z.exe",
+          "7za.exe",
+          "rar.exe",
+          "winrar.exe"
+        ],
+        "novel_on_host": true
+      },
+      "tactic": "Collection",
+      "technique_id": "T1560.001",
+      "technique_name": "Archive Collected Data: Archive via Utility",
+      "status": "observed",
+      "confidence": 0.5,
+      "compromise_signal": false,
+      "rationale": "An archive utility ran in create mode on a host where it was not seen during the baseline window.",
+      "limitations": "Requires command-line telemetry. Says nothing about whether the archived data was sensitive."
+    },
+    {
+      "rule_id": "R007",
+      "detector": "failed_auth_burst",
+      "params": {},
+      "tactic": "Credential Access",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force",
+      "status": "inferred",
+      "confidence": 0.5,
+      "compromise_signal": false,
+      "rationale": "Several failed logons for one account against one host from one source within a short window.",
+      "limitations": "Lockouts, expired passwords and misconfigured services look similar.",
+      "attempt_only": true
+    },
+    {
+      "rule_id": "R008",
+      "detector": "large_external_transfer",
+      "params": {},
+      "tactic": "Exfiltration",
+      "technique_id": null,
+      "technique_name": "Tactic-level inference only (no technique identified)",
+      "status": "inferred",
+      "confidence": 0.5,
+      "compromise_signal": false,
+      "rationale": "A large outbound transfer to a non-internal address. Volume alone cannot identify the exfiltration technique.",
+      "limitations": "Backups, software updates and uploads also move large volumes."
+    },
+    {
+      "rule_id": "R009",
+      "detector": "alert_ports",
+      "params": {
+        "ports": [
+          445
+        ]
+      },
+      "tactic": "Lateral Movement",
+      "technique_id": "T1021.002",
+      "technique_name": "Remote Services: SMB/Windows Admin Shares",
+      "status": "observed",
+      "confidence": 0.85,
+      "compromise_signal": false,
+      "rationale": "A lateral-movement alert whose corroborating network flow used TCP/445.",
+      "limitations": "Status is downgraded to 'inferred' when the alert itself is inferred."
+    },
+    {
+      "rule_id": "R010",
+      "detector": "alert_ports",
+      "params": {
+        "ports": [
+          3389
+        ],
+        "logon_types": [
+          10
+        ]
+      },
+      "tactic": "Lateral Movement",
+      "technique_id": "T1021.001",
+      "technique_name": "Remote Services: Remote Desktop Protocol",
+      "status": "observed",
+      "confidence": 0.85,
+      "compromise_signal": false,
+      "rationale": "A lateral-movement alert on TCP/3389 or with logon type 10 (RemoteInteractive).",
+      "limitations": "Status is downgraded to 'inferred' when the alert itself is inferred."
+    },
+    {
+      "rule_id": "R011",
+      "detector": "alert_generic",
+      "params": {},
+      "tactic": "Lateral Movement",
+      "technique_id": null,
+      "technique_name": "Tactic-level inference only (protocol not identified)",
+      "status": "inferred",
+      "confidence": 0.4,
+      "compromise_signal": false,
+      "rationale": "A lateral-movement alert whose protocol cannot be determined from the available evidence.",
+      "limitations": "Used only when no protocol-specific rule matches."
+    }
+  ]
+}
